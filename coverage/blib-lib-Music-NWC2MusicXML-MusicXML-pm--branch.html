@@ -20,7 +20,7 @@ https://pjcj.net
 <h1>Branch Coverage</h1>
 <table>
 <tr><td class="h" align="right">File:</td><td align="left">blib/lib/Music/NWC2MusicXML/MusicXML.pm</td></tr>
-<tr><td class="h" align="right">Coverage:</td><td align="left" class="c1">86.4%</td></tr>
+<tr><td class="h" align="right">Coverage:</td><td align="left" class="c1">86.9%</td></tr>
 </table>
 <div><br/></div>
 <table>
@@ -128,65 +128,71 @@ https://pjcj.net
 <tr><td class="h"><a id="L1485">1485</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $tie_stop</td></tr>
 <tr><td class="h"><a id="L1486">1486</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $tie_start</td></tr>
 <tr><td class="h"><a id="L1492">1492</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $pitch-&gt;{&#39;accidental&#39;}</td></tr>
-<tr><td class="h"><a id="L1496">1496</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $tie_stop</td></tr>
-<tr><td class="h"><a id="L1497">1497</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $tie_start</td></tr>
-<tr><td class="h"><a id="L1498">1498</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $slur_stop</td></tr>
-<tr><td class="h"><a id="L1499">1499</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $slur_start</td></tr>
-<tr><td class="h"><a id="L1500">1500</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if not $is_chord_member and $ev_ann-&gt;{&#39;fermata&#39;}</td></tr>
-<tr><td class="h"><a id="L1504">1504</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">!$is_chord_member ? :</td></tr>
-<tr><td class="h"><a id="L1506">1506</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@artic_tokens)</td></tr>
-<tr><td class="h"><a id="L1510">1510</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $map)</td></tr>
-<tr><td class="h"><a id="L1514">1514</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($map-&gt;{&#39;group&#39;} eq &#39;articulations&#39;) { }</td></tr>
+<tr><td class="h"><a id="L1497">1497</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $tie_stop</td></tr>
+<tr><td class="h"><a id="L1498">1498</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $tie_start</td></tr>
+<tr><td class="h"><a id="L1499">1499</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $slur_stop</td></tr>
+<tr><td class="h"><a id="L1500">1500</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $slur_start</td></tr>
+<tr><td class="h"><a id="L1501">1501</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if not $is_chord_member and $ev_ann-&gt;{&#39;fermata&#39;}</td></tr>
+<tr><td class="h"><a id="L1502">1502</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $is_chord_member</td></tr>
+<tr><td class="h"><a id="L1506">1506</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">!$is_chord_member ? :</td></tr>
+<tr><td class="h"><a id="L1508">1508</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@artic_tokens)</td></tr>
+<tr><td class="h"><a id="L1512">1512</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $map)</td></tr>
+<tr><td class="h"><a id="L1516">1516</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($map-&gt;{&#39;group&#39;} eq &#39;articulations&#39;) { }</td></tr>
 <tr><td class="h"></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">elsif ($map-&gt;{&#39;group&#39;} eq &#39;ornaments&#39;) { }</td></tr>
-<tr><td class="h"><a id="L1518">1518</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@artic_els)</td></tr>
-<tr><td class="h"><a id="L1523">1523</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@ornament_els)</td></tr>
-<tr><td class="h"><a id="L1531">1531</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@nots)</td></tr>
-<tr><td class="h"><a id="L1538">1538</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ($is_chord_member)</td></tr>
-<tr><td class="h"><a id="L1565">1565</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $measure_ticks) { }</td></tr>
-<tr><td class="h"><a id="L1576">1576</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($ev_ann-&gt;{&#39;fermata&#39;})</td></tr>
-<tr><td class="h"><a id="L1607">1607</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$first ? :</td></tr>
-<tr><td class="h"><a id="L1655">1655</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if ($pos_str =~ /\A([#bnx]*)(-?\d+)\^?\z/)</td></tr>
-<tr><td class="h"><a id="L1670">1670</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $acc = $ACCIDENTAL_MAP{$acc_prefix}) { }</td></tr>
-<tr><td class="h"><a id="L1682">1682</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $key_fifths</td></tr>
-<tr><td class="h"><a id="L1685">1685</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$key_fifths &gt; 0 ? :</td></tr>
-<tr><td class="h"><a id="L1688">1688</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">abs $key_fifths &gt; 7 ? :</td></tr>
-<tr><td class="h"><a id="L1690">1690</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $steps-&gt;[$k] == $step_i</td></tr>
-<tr><td class="h"><a id="L1697">1697</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $event-&gt;type eq &quot;Rest&quot;</td></tr>
-<tr><td class="h"><a id="L1699">1699</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">($d-&gt;{&#39;base_dur&#39;} // &#39;&#39;) eq &#39;Whole&#39; &amp;&amp; !($d-&gt;{&#39;dots&#39;} // 0) ? :</td></tr>
-<tr><td class="h"><a id="L1706">1706</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $ts and $ts-&gt;{&#39;beats&#39;} and $ts-&gt;{&#39;beat_type&#39;}</td></tr>
-<tr><td class="h"><a id="L1708">1708</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $num % $ts-&gt;{&#39;beat_type&#39;}</td></tr>
-<tr><td class="h"><a id="L1731">1731</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (length $text)</td></tr>
-<tr><td class="h"><a id="L1736">1736</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">length $text ? :</td></tr>
-<tr><td class="h"><a id="L1740">1740</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $dot</td></tr>
-<tr><td class="h"><a id="L1755">1755</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (exists $DYNAMIC_MAP{$marking})</td></tr>
-<tr><td class="h"><a id="L1756">1756</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $marking ne &quot;&quot;</td></tr>
-<tr><td class="h"><a id="L1760">1760</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
-<tr><td class="h"><a id="L1769">1769</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $dyn_vel and defined $dyn_vel-&gt;{$marking})</td></tr>
-<tr><td class="h"><a id="L1792">1792</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $wedge_type</td></tr>
-<tr><td class="h"><a id="L1794">1794</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
-<tr><td class="h"><a id="L1817">1817</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $text</td></tr>
-<tr><td class="h"><a id="L1819">1819</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
-<tr><td class="h"><a id="L1847">1847</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless length $text</td></tr>
-<tr><td class="h"><a id="L1849">1849</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
-<tr><td class="h"><a id="L1863">1863</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">unless length $text</td></tr>
-<tr><td class="h"><a id="L1865">1865</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
-<tr><td class="h"><a id="L1879">1879</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">unless defined $map</td></tr>
-<tr><td class="h"><a id="L1883">1883</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if (defined $map-&gt;{&#39;element&#39;})</td></tr>
-<tr><td class="h"><a id="L1888">1888</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if (defined $map-&gt;{&#39;words&#39;})</td></tr>
-<tr><td class="h"><a id="L1902">1902</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">$name ? :</td></tr>
-<tr><td class="h"><a id="L1938">1938</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if defined $clef-&gt;{&#39;line&#39;}</td></tr>
-<tr><td class="h"><a id="L1966">1966</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $key = $staff-&gt;initial_key)</td></tr>
-<tr><td class="h"><a id="L1972">1972</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $ts = $staff-&gt;initial_timesig)</td></tr>
-<tr><td class="h"><a id="L1979">1979</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $clef_name = $staff-&gt;initial_clef)</td></tr>
-<tr><td class="h"><a id="L1982">1982</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $clef)</td></tr>
-<tr><td class="h"><a id="L1988">1988</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if defined $clef-&gt;{&#39;line&#39;}</td></tr>
-<tr><td class="h"><a id="L1993">1993</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($trans)</td></tr>
-<tr><td class="h"><a id="L2018">2018</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if $d &gt; 0</td></tr>
-<tr><td class="h"><a id="L2023">2023</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless grep {_is_whole_rest($_);} @{$staff-&gt;events;}</td></tr>
-<tr><td class="h"><a id="L2027">2027</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $ts-&gt;{&#39;beats&#39;} and $ts-&gt;{&#39;beat_type&#39;}</td></tr>
-<tr><td class="h"><a id="L2034">2034</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless %seen_denoms</td></tr>
-<tr><td class="h"><a id="L2061">2061</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $s</td></tr>
-<tr><td class="h"><a id="L2082">2082</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless exists $MESSAGES{$key}</td></tr>
+<tr><td class="h"><a id="L1520">1520</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@artic_els)</td></tr>
+<tr><td class="h"><a id="L1525">1525</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@ornament_els)</td></tr>
+<tr><td class="h"><a id="L1533">1533</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@nots)</td></tr>
+<tr><td class="h"><a id="L1540">1540</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ($is_chord_member)</td></tr>
+<tr><td class="h"><a id="L1567">1567</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $measure_ticks) { }</td></tr>
+<tr><td class="h"><a id="L1580">1580</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $ev_ann-&gt;{&#39;fermata&#39;}</td></tr>
+<tr><td class="h"><a id="L1582">1582</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (@nots)</td></tr>
+<tr><td class="h"><a id="L1593">1593</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $d-&gt;{&#39;triplet&#39;} and not $d-&gt;{&#39;is_grace&#39;}</td></tr>
+<tr><td class="h"><a id="L1606">1606</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $d-&gt;{&#39;is_grace&#39;}</td></tr>
+<tr><td class="h"><a id="L1608">1608</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $position eq &quot;First&quot;</td></tr>
+<tr><td class="h"><a id="L1609">1609</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $position eq &quot;End&quot;</td></tr>
+<tr><td class="h"><a id="L1635">1635</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$first ? :</td></tr>
+<tr><td class="h"><a id="L1684">1684</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if ($pos_str =~ /\A([#bnx]*)(-?\d+)\^?\z/)</td></tr>
+<tr><td class="h"><a id="L1699">1699</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $acc = $ACCIDENTAL_MAP{$acc_prefix}) { }</td></tr>
+<tr><td class="h"><a id="L1711">1711</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $key_fifths</td></tr>
+<tr><td class="h"><a id="L1714">1714</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$key_fifths &gt; 0 ? :</td></tr>
+<tr><td class="h"><a id="L1717">1717</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">abs $key_fifths &gt; 7 ? :</td></tr>
+<tr><td class="h"><a id="L1719">1719</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $steps-&gt;[$k] == $step_i</td></tr>
+<tr><td class="h"><a id="L1726">1726</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $event-&gt;type eq &quot;Rest&quot;</td></tr>
+<tr><td class="h"><a id="L1728">1728</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">($d-&gt;{&#39;base_dur&#39;} // &#39;&#39;) eq &#39;Whole&#39; &amp;&amp; !($d-&gt;{&#39;dots&#39;} // 0) ? :</td></tr>
+<tr><td class="h"><a id="L1735">1735</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $ts and $ts-&gt;{&#39;beats&#39;} and $ts-&gt;{&#39;beat_type&#39;}</td></tr>
+<tr><td class="h"><a id="L1737">1737</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $num % $ts-&gt;{&#39;beat_type&#39;}</td></tr>
+<tr><td class="h"><a id="L1760">1760</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (length $text)</td></tr>
+<tr><td class="h"><a id="L1765">1765</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">length $text ? :</td></tr>
+<tr><td class="h"><a id="L1769">1769</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $dot</td></tr>
+<tr><td class="h"><a id="L1784">1784</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (exists $DYNAMIC_MAP{$marking})</td></tr>
+<tr><td class="h"><a id="L1785">1785</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $marking ne &quot;&quot;</td></tr>
+<tr><td class="h"><a id="L1789">1789</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
+<tr><td class="h"><a id="L1798">1798</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (defined $dyn_vel and defined $dyn_vel-&gt;{$marking})</td></tr>
+<tr><td class="h"><a id="L1821">1821</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $wedge_type</td></tr>
+<tr><td class="h"><a id="L1823">1823</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
+<tr><td class="h"><a id="L1846">1846</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $text</td></tr>
+<tr><td class="h"><a id="L1848">1848</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
+<tr><td class="h"><a id="L1876">1876</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless length $text</td></tr>
+<tr><td class="h"><a id="L1878">1878</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
+<tr><td class="h"><a id="L1892">1892</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">unless length $text</td></tr>
+<tr><td class="h"><a id="L1894">1894</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">lc $placement eq &#39;above&#39; ? :</td></tr>
+<tr><td class="h"><a id="L1908">1908</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">unless defined $map</td></tr>
+<tr><td class="h"><a id="L1912">1912</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if (defined $map-&gt;{&#39;element&#39;})</td></tr>
+<tr><td class="h"><a id="L1917">1917</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if (defined $map-&gt;{&#39;words&#39;})</td></tr>
+<tr><td class="h"><a id="L1931">1931</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">$name ? :</td></tr>
+<tr><td class="h"><a id="L1967">1967</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if defined $clef-&gt;{&#39;line&#39;}</td></tr>
+<tr><td class="h"><a id="L1995">1995</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $key = $staff-&gt;initial_key)</td></tr>
+<tr><td class="h"><a id="L2001">2001</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $ts = $staff-&gt;initial_timesig)</td></tr>
+<tr><td class="h"><a id="L2008">2008</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $clef_name = $staff-&gt;initial_clef)</td></tr>
+<tr><td class="h"><a id="L2011">2011</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $clef)</td></tr>
+<tr><td class="h"><a id="L2017">2017</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if defined $clef-&gt;{&#39;line&#39;}</td></tr>
+<tr><td class="h"><a id="L2022">2022</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($trans)</td></tr>
+<tr><td class="h"><a id="L2047">2047</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if $d &gt; 0</td></tr>
+<tr><td class="h"><a id="L2052">2052</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless grep {_is_whole_rest($_);} @{$staff-&gt;events;}</td></tr>
+<tr><td class="h"><a id="L2056">2056</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $ts-&gt;{&#39;beats&#39;} and $ts-&gt;{&#39;beat_type&#39;}</td></tr>
+<tr><td class="h"><a id="L2063">2063</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless %seen_denoms</td></tr>
+<tr><td class="h"><a id="L2090">2090</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless defined $s</td></tr>
+<tr><td class="h"><a id="L2111">2111</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless exists $MESSAGES{$key}</td></tr>
 </table>
 </body>
 </html>
