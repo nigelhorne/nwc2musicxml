@@ -36,7 +36,7 @@ default) is all that is required. Nothing needs CGI, PHP, rewrites or modules.
 | `commands.html` | The `nwc2musicxml` synopsis, options and exit codes |
 | `api.html` | `new`, `convert`, `batch_convert`, `diagnostics`, the stages on their own |
 | `formats.html` | Every NWC construct that has a MusicXML destination |
-| `limitations.html` | Tuplets, multi-voice staves, page size, and the unvalidated paths |
+| `limitations.html` | Multi-voice staves, page size, and the unvalidated paths |
 | `changelog.html` | The highlights of each release |
 
 ## Shared conventions

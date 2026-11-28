@@ -23,7 +23,7 @@
 	"applicationCategory": "MultimediaApplication",
 	"operatingSystem": "Linux, macOS, Windows",
 	"programmingLanguage": "Perl",
-	"softwareVersion": "0.002.4",
+	"softwareVersion": "0.003.1",
 	"license": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html",
 	"url": "https://nwc2musicxml.nigelhorne.com/",
 	"sameAs": [
@@ -139,9 +139,7 @@ my $out = $converter-&gt;convert(input =&gt; 'Pilgrim.nwc', overwrite =&gt; 1);
 
 	<h2>What it does not do</h2>
 	<p>
-		Tuplet <em>notation</em> is not emitted yet: the durations are exact, but
-		the <code>&lt;time-modification&gt;</code> and <code>&lt;tuplet&gt;</code>
-		elements that make a score print them as triplets are missing. A staff's
+		A staff's
 		simultaneous voices are all written to voice 1, the page is fixed to A4,
 		and the lyric and flow-control paths have not been validated against a
 		golden score. <a href="limitations.html">The whole list is here</a>.
@@ -164,7 +162,7 @@ my $out = $converter-&gt;convert(input =&gt; 'Pilgrim.nwc', overwrite =&gt; 1);
 
 <footer class="site-footer">
 	<div class="wrap">
-		<p>Music::NWC2MusicXML 0.002.4 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
+		<p>Music::NWC2MusicXML 0.003.1 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
 		<p>
 			<a href="https://metacpan.org/pod/Music::NWC2MusicXML">MetaCPAN</a> ·
 			<a href="https://metacpan.org/pod/nwc2musicxml">nwc2musicxml</a> ·

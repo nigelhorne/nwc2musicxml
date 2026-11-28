@@ -52,7 +52,7 @@
 			<tbody>
 				<tr><td>Note, with any duration NWC allows</td><td><code>&lt;note&gt;</code> with <code>&lt;pitch&gt;</code> and <code>&lt;duration&gt;</code>, in the divisions the score needs.</td></tr>
 				<tr><td>Dots, double dots</td><td>The duration itself; a dotted value is one number, not a note plus a tie.</td></tr>
-				<tr><td>Triplets and other tuplets</td><td>The duration is exact. The <code>&lt;time-modification&gt;</code> element that would print the bracket is not emitted yet.</td></tr>
+				<tr><td>Triplets</td><td>Two thirds of the written duration, with <code>&lt;time-modification&gt;</code> and a <code>&lt;tuplet&gt;</code> bracket.</td></tr>
 				<tr><td>Chord</td><td>One <code>&lt;note&gt;</code> per pitch, the second and later ones marked <code>&lt;chord/&gt;</code>.</td></tr>
 				<tr><td>Rest</td><td><code>&lt;note&gt;&lt;rest/&gt;</code> with the same duration handling.</td></tr>
 				<tr><td>Grace note</td><td><code>&lt;grace/&gt;</code> immediately before the pitch, with no <code>&lt;duration&gt;</code> — the schema puts grace notes in a separate content branch.</td></tr>
@@ -160,7 +160,7 @@
 
 <footer class="site-footer">
 	<div class="wrap">
-		<p>Music::NWC2MusicXML 0.002.4 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
+		<p>Music::NWC2MusicXML 0.003.1 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
 		<p>
 			<a href="https://metacpan.org/pod/Music::NWC2MusicXML">MetaCPAN</a> ·
 			<a href="https://metacpan.org/pod/nwc2musicxml">nwc2musicxml</a> ·

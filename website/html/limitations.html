@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Limits — Music::NWC2MusicXML</title>
-<meta name="description" content="What Music::NWC2MusicXML does not convert yet: tuplet notation, multiple voices on one staff, custom page sizes, and lyrics and flow control that are not yet validated.">
+<meta name="description" content="What Music::NWC2MusicXML does not convert yet: multiple voices on one staff, custom page sizes, and lyrics and flow control that are not yet validated.">
 <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12161b" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="limitations.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Music::NWC2MusicXML">
 <meta property="og:title" content="Limits — Music::NWC2MusicXML">
-<meta property="og:description" content="What Music::NWC2MusicXML does not convert yet: tuplet notation, multiple voices on one staff, custom page sizes, and lyrics and flow control that are not yet validated.">
+<meta property="og:description" content="What Music::NWC2MusicXML does not convert yet: multiple voices on one staff, custom page sizes, and lyrics and flow control that are not yet validated.">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../css/site.css">
 </head>
@@ -43,16 +43,6 @@
 		What the conversion cannot do yet, and what it leaves behind on purpose.
 		Everything here is a known gap rather than a surprise, and the first three
 		are the ones most likely to be noticed.
-	</p>
-
-	<h2>Tuplet notation</h2>
-	<p>
-		Durations are stored exactly as rationals in quarter-note units, so a
-		triplet inside a measure is <em>the right length</em> and the measure adds
-		up. What is missing is the notation: no
-		<code>&lt;time-modification&gt;</code> and no <code>&lt;tuplet&gt;</code>
-		bracket is written, so the score prints the notes at their plain values
-		without the "3" over them. Playback is right; the page is not.
 	</p>
 
 	<h2>More than one voice on a staff</h2>
@@ -122,7 +112,7 @@
 
 <footer class="site-footer">
 	<div class="wrap">
-		<p>Music::NWC2MusicXML 0.002.4 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
+		<p>Music::NWC2MusicXML 0.003.1 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
 		<p>
 			<a href="https://metacpan.org/pod/Music::NWC2MusicXML">MetaCPAN</a> ·
 			<a href="https://metacpan.org/pod/nwc2musicxml">nwc2musicxml</a> ·
