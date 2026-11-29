@@ -14,8 +14,8 @@ if($^O eq 'darwin') {
 WriteMakefile(
 	NAME             => 'Music::NWC2MusicXML',
 	AUTHOR           => 'Nigel Horne <njh@nigelhorne.com>',
+	ABSTRACT_FROM     => 'lib/Music/NWC2MusicXML.pm',
 	VERSION_FROM     => 'lib/Music/NWC2MusicXML.pm',
-	ABSTRACT_FROM    => 'lib/Music/NWC2MusicXML.pm',
 	LICENSE          => 'gpl_2',
 	MIN_PERL_VERSION => '5.036',
 	EXE_FILES        => [ 'bin/nwc2musicxml' ],

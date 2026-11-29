@@ -290,7 +290,7 @@ generator strips the suffix to match the tied-to note.
 =head2 Dynamic variance (text markings)
 
 NWC C<DynVariance> (also exported as C<DynamicVariance> by some NWC versions)
-records represent written-out dynamic variance text — not hairpins.
+records represent written-out dynamic variance text -- not hairpins.
 C<Style:Crescendo> produces C<< <words font-style="italic">cresc.</words> >>;
 C<Style:Diminuendo> produces C<< <words font-style="italic">dim.</words> >>;
 C<Style:crescOff> (the end-of-phrase marker for an extended text cresc.) emits
@@ -2335,12 +2335,13 @@ parser.
 
 Nigel Horne C<< <nigel.horne@gmail.com> >>
 
-=head1 LICENSE AND COPYRIGHT
+=head1 LICENSE
 
-This library is free software; you can redistribute it and/or modify it
-under the same terms as Perl itself.
+Copyright 2026 Nigel Horne.
 
-Copyright (C) 2025 Nigel Horne.
+Usage is subject to the GPL2 licence terms.
+If you use it,
+please let me know.
 
 =head1 FORMAL SPECIFICATION
 

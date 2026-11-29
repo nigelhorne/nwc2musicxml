@@ -1,6 +1,6 @@
 Revision history for Music-NWC2MusicXML
 
-0.003.2	NOT YET RELEASED
+0.003.2
 	[ Bug Fixes ]
 	- Parser: the second voice of a split chord (the Dur2 and Pos2 fields)
 	  was ignored, so its notes were missing from the output.
