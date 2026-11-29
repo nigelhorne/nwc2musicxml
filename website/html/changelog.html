@@ -45,9 +45,11 @@
 		with the distribution.
 	</p>
 
-	<h2>0.003.2 <span class="muted small">— not yet released</span></h2>
+	<h2>0.003.2 <span class="muted small">— 29 November 2026</span></h2>
 	<ul>
-		<li>Notes in the second voice of a split chord were missing from the output, and <code>RestChord</code> records were dropped altogether. Both voices are now written.</li>
+		<li>A split chord's second voice — the <code>Dur2</code> and <code>Pos2</code> fields — was ignored, so its notes never reached the output.</li>
+		<li><code>RestChord</code> records, a rest over a second voice, were discarded entirely, losing both the rest and its notes and leaving the bar short.</li>
+		<li>Second voices are now written as voice 2, or 3 and above where their notes overlap, with <code>&lt;backup&gt;</code> and <code>&lt;forward&gt;</code> keeping the voices aligned, their own ties and slurs, and stem directions in bars that have two voices.</li>
 	</ul>
 
 	<h2>0.003.1 <span class="muted small">— 27 November 2026</span></h2>
@@ -122,7 +124,7 @@
 
 <footer class="site-footer">
 	<div class="wrap">
-		<p>Music::NWC2MusicXML 0.002.4 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
+		<p>Music::NWC2MusicXML 0.003.2 — Copyright 2026 Nigel Horne. Released under the GNU General Public License, version 2.</p>
 		<p>
 			<a href="https://metacpan.org/pod/Music::NWC2MusicXML">MetaCPAN</a> ·
 			<a href="https://metacpan.org/pod/nwc2musicxml">nwc2musicxml</a> ·

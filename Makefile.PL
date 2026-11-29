@@ -44,6 +44,8 @@ WriteMakefile(
 	}, TEST_REQUIRES => {
 		'File::Copy'              => 0,
 		'File::Temp'              => 0,
+		'IPC::Open3'              => 0,
+		'Symbol'                  => 0,
 		'Test::DescribeMe' => 0,
 		'Test::Exception'         => 0,
 		'Test::Memory::Cycle'     => 0,

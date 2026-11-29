@@ -607,8 +607,22 @@ __END__
 
 =head1 DIAGNOSTICS
 
-See C<%MESSAGES> hash in source for all message keys and their
-C<sprintf>-compatible format strings.
+All user-visible strings raised by this module come from C<%MESSAGES>; each
+key is formatted with C<sprintf>.
+
+| Code                   | Meaning                                    | Resolution                     |
+|------------------------|--------------------------------------------|--------------------------------|
+| error_internal         | Internal error (including an invalid log  | Report as a bug                |
+|                        | level passed to C<new>)                    |                                |
+| error_open_warn_file   | The warnings file could not be opened      | Check the path and permissions |
+| warn_unsupported_obj   | NWC object has no MusicXML mapping         | Recorded as a warning          |
+| warn_approx_feature    | NWC feature was approximated               | Recorded as a warning          |
+| warn_no_equivalent     | NWC feature has no MusicXML equivalent     | Preserved in diagnostics       |
+| info_file_start        | Conversion of a file has started           | Informational                  |
+| info_file_done         | Conversion of a file has finished          | Informational                  |
+| info_file_failed       | Conversion of a file has failed            | See the accompanying error     |
+| info_summary           | Batch summary (processed/successful/       | Informational                  |
+|                        | warnings/failed)                           |                                |
 
 =head1 LIMITATIONS
 
