@@ -43,11 +43,23 @@ sub _run_cli {
 # Run the script in-process so that one subroutine can be replaced: the
 # warning and internal-error statuses cannot otherwise be reached from
 # outside the library.
+#
+# The driver goes in a temporary file rather than into C<-e>: on Win32
+# IPC::Open3 builds a command line for cmd.exe, which mangles the quotes in
+# the driver source.
 sub _run_cli_with {
 	my ($setup, @args) = @_;
-	my $script = "no warnings 'redefine'; $setup; do '$CLI_ABS'; "
-		. 'die "script did not exit\n" unless $@; exit 9;';
-	return _capture($^X, '-Ilib', '-MMusic::NWC2MusicXML', '-e', $script, @args);
+	my $dir    = tempdir(CLEANUP => 1);
+	my $driver = File::Spec->catfile($dir, 'cli_driver.pl');
+	(my $script = $CLI_ABS) =~ s/([\\'])/\\$1/g;
+	open my $fh, '>', $driver or die "Cannot write $driver: $!";
+	print $fh "use lib 'lib'; use Music::NWC2MusicXML;\n",
+		"no warnings 'redefine';\n",
+		$setup, ";\n",
+		"do '$script';\n",
+		"die q{script did not exit} unless \$@;\n";
+	close $fh;
+	return _capture($^X, $driver, @args);
 }
 
 sub _valid_input {
