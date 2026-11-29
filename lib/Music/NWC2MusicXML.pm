@@ -585,8 +585,6 @@ __END__
 =item * MusicXML validation against the official DTD/XSD is not performed
 internally; use an external validator with C<--validate>.
 
-=item * Slurs within the second voice of a split chord are not emitted.
-
 =back
 
 =head1 DEPENDENCIES

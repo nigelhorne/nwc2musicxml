@@ -7,8 +7,8 @@ Revision history for Music-NWC2MusicXML
 	- Parser: RestChord records (a rest over a second voice) were discarded,
 	  losing both the rest and the notes and leaving the bar short.
 	- MusicXML: second voices are now written as voice 2 (3 and so on where
-	  they overlap) using <backup> and <forward>, with their own ties and,
-	  in bars that have two voices, stem directions.
+	  they overlap) using <backup> and <forward>, with their own ties and
+	  slurs and, in bars that have two voices, stem directions.
 
 0.003.1	Fri Nov 27 09:50:06 PM EST 2026
 	[ Bug Fixes ]

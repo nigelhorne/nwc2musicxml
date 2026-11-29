@@ -99,6 +99,65 @@ subtest 'second-voice tie skips notes it overlaps' => sub {
 	like $notes[3], qr{<tie type="start"/>.*<voice>2</voice>}s, 'long note starts it';
 };
 
+# "voice:step" followed by each slur on that note, e.g. "2:B start1".
+sub slurs {
+	my ($xml) = @_;
+	my @out;
+	for my $note ($xml =~ m{<note>.*?</note>}gs) {
+		my @marks = $note =~ m{<slur number="(\d)" type="(\w+)"/>}g;
+		next unless @marks;
+		my ($voice) = $note =~ m{<voice>(\d+)};
+		my ($step)  = $note =~ m{<step>(\w)};
+		my $text = "$voice:$step";
+		while (my ($number, $type) = splice @marks, 0, 2) {
+			$text .= " $type$number";
+		}
+		push @out, $text;
+	}
+	return \@out;
+}
+
+subtest 'second-voice slur ends in the second voice' => sub {
+	my (undef, $xml) = convert(
+		'|Chord|Dur:4th|Pos:-4|Dur2:4th,Slur|Pos2:0',
+		'|Chord|Dur:4th|Pos:-4|Dur2:4th|Pos2:1',
+	);
+	is_deeply slurs($xml), [ '2:B start1', '2:C stop1' ], 'start and stop';
+};
+
+subtest 'second-voice slur lands on a note after the long note' => sub {
+	my (undef, $xml) = convert(
+		'|Chord|Dur:4th|Pos:-4|Dur2:Half,Slur|Pos2:0',
+		'|Note|Dur:4th|Pos:-3',
+		'|Chord|Dur:Half|Pos:1,3',
+	);
+	is_deeply slurs($xml), [ '1:C stop1', '2:B start1' ],
+		'overlapped note is skipped and the next one ends the arc';
+	my @notes = $xml =~ m{<note>.*?</note>}gs;
+	like $notes[2], qr{<step>C</step>.*<slur number="1" type="stop"/>}s,
+		'on the first note of the landing chord only';
+};
+
+subtest 'slurs in both voices at once' => sub {
+	my (undef, $xml) = convert(
+		'|Chord|Dur:4th,Slur|Pos:-4|Dur2:Half,Slur|Pos2:0',
+		'|Note|Dur:4th|Pos:-3',
+		'|Note|Dur:Half|Pos:1',
+	);
+	is_deeply slurs($xml),
+		[ '1:E start2', '1:F stop2', '1:C stop1', '2:B start1' ],
+		'distinct numbers';
+};
+
+subtest 'RestChord second voice can be slurred, to the end of the staff' => sub {
+	my (undef, $xml) = convert(
+		'|RestChord|Dur:4th|Dur2:4th,Slur|Pos2:0',
+		'|Rest|Dur:4th',
+	);
+	is_deeply slurs($xml), [ '2:B stop1 start1' ],
+		'unterminated arc is closed as in the first voice';
+};
+
 subtest 'divisions cover the second voice' => sub {
 	my (undef, $xml) = convert(
 		'|Chord|Dur:4th|Pos:-4|Dur2:8th,Dotted|Pos2:0',

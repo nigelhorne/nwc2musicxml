@@ -1328,6 +1328,8 @@ sub _add_second_voice {
 			stem           => _first_voice_stem($event) eq 'up' ? 'down' : 'up',
 			tie_stop_keys  => $ev_ann->{tie2_stop_keys},
 			tie_start_keys => $ev_ann->{tie2_start_keys},
+			slur_start     => $ev_ann->{slur2_start},
+			slur_stop      => $ev_ann->{slur2_stop},
 		},
 		$bar_accidentals
 	);
@@ -1385,6 +1387,7 @@ sub _annotate_events {
 	my $slur_num      = 0;
 	my $last_slur_ev  = undef;
 	my $last_slur_num = 0;
+	my $slur2;         # open second-voice arc: { number, end, key }
 	my %pending_tie;   # pos_key => time at which the tied note ends
 	my $now = 0;       # onset of the current event, in quarter notes
 
@@ -1426,6 +1429,25 @@ sub _annotate_events {
 				}
 			}
 		}
+		# Second-voice slur.  The arc lands on the first note that starts once
+		# the slurred note has ended and is not itself slurred; that note is in
+		# the second voice if there is one there, otherwise in the first.
+		my $v2       = $d->{voice2};
+		my $v2_slur  = $v2 && any { $_ eq 'Slur' } @{ $v2->{articulations} // [] };
+		if ($slur2 && !$v2_slur && ($v2 || $type ne 'Rest')
+			&& $slur2->{end} <= $now + $TIME_EPSILON) {
+			$ann{$key}{ $v2 ? 'slur2_stop' : 'slur2_land' } = $slur2->{number};
+			undef $slur2;
+		}
+		if ($v2_slur) {
+			unless ($slur2) {
+				$slur_num = ($slur_num % $MAX_SLUR_NUMBER) + 1;
+				$ann{$key}{slur2_start} = $slur_num;
+				$slur2 = { number => $slur_num };
+			}
+			$slur2->{end} = $now + $v2->{duration}[0] / $v2->{duration}[1];
+			$slur2->{key} = $key;
+		}
 		$now += $length;
 
 		# Slur tracking (not applicable to rests -- rests are inside slur spans
@@ -1438,10 +1460,10 @@ sub _annotate_events {
 			unless ($in_slur) {
 				$slur_num = ($slur_num % $MAX_SLUR_NUMBER) + 1;
 				$ann{$key}{slur_start} = $slur_num;
+				$last_slur_num = $slur_num;
 				$in_slur = 1;
 			}
 			$last_slur_ev  = $key;   # kept only for the end-of-staff fallback below
-			$last_slur_num = $slur_num;
 		} else {
 			if ($in_slur) {
 				# Stop goes on the landing note (first note WITHOUT Slur), not the
@@ -1456,6 +1478,7 @@ sub _annotate_events {
 
 	# Close any slur still open at the end of the staff
 	$ann{$last_slur_ev}{slur_stop} = $last_slur_num if $in_slur && defined $last_slur_ev;
+	$ann{ $slur2->{key} }{slur2_stop} = $slur2->{number} if $slur2;
 
 	return \%ann;
 }
@@ -1610,6 +1633,8 @@ sub _emit_note_event {
 	push @nots, "${pad}${i}${i}<tied type=\"start\"/>"              if $tie_start;
 	push @nots, "${pad}${i}${i}<slur number=\"$slur_stop\" type=\"stop\"/>"   if $slur_stop;
 	push @nots, "${pad}${i}${i}<slur number=\"$slur_start\" type=\"start\"/>" if $slur_start;
+	push @nots, "${pad}${i}${i}<slur number=\"$ev_ann->{slur2_land}\" type=\"stop\"/>"
+		if !$is_chord_member && $ev_ann->{slur2_land};
 	push @nots, "${pad}${i}${i}<fermata/>" if !$is_chord_member && $ev_ann->{fermata};
 	push @nots, _emit_tuplet($d, "${pad}${i}${i}") unless $is_chord_member;
 
@@ -1744,6 +1769,7 @@ sub _emit_chord_event {
 			($first ? (
 				slur_start => $ev_ann->{slur_start},
 				slur_stop  => $ev_ann->{slur_stop},
+				slur2_land => $ev_ann->{slur2_land},
 				lyrics     => $ev_ann->{lyrics},
 				fermata    => $ev_ann->{fermata},
 			) : ()),
@@ -2295,8 +2321,7 @@ B<Resolution:> a regular barline is used.
 =item *
 
 The second voice of a split chord or C<RestChord> (the C<Dur2> and C<Pos2>
-fields) is written as voice 2, or higher where such notes overlap.  Slurs
-within it are not emitted.
+fields) is written as voice 2, or higher where such notes overlap.
 
 =item *
 

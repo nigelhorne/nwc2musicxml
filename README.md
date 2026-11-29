@@ -247,7 +247,6 @@ Return the `Music::NWC2MusicXML::Diagnostics` instance.
 - Parallel batch processing is not implemented; files are converted sequentially.
 - MusicXML validation against the official DTD/XSD is not performed
 internally; use an external validator with `--validate`.
-- Slurs within the second voice of a split chord are not emitted.
 
 ## Dependencies
 
