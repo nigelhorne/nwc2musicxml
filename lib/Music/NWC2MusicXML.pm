@@ -4,15 +4,13 @@ use strict;
 use warnings;
 use autodie qw(:all);
 
-use version; our $VERSION = version->declare('0.003.1');
+use version; our $VERSION = version->declare('0.003.2');
 
 # ---------------------------------------------------------------------------
 # Post-release roadmap
 # ---------------------------------------------------------------------------
 # TODO: read custom page dimensions from PgSetup (Width/Height) instead of
 #       assuming A4 (210 x 297 mm) in _compute_page_layout
-# TODO: multi-voice staves -- split simultaneous RestChord streams into
-#       MusicXML voice 2+ with independent stem directions
 # TODO: verify lyrics end-to-end against a golden NWC file that contains
 #       Lyric records (_annotate_lyrics and emission code both exist)
 # TODO: verify FlowControl round-trip against a golden NWC file that contains
@@ -70,7 +68,7 @@ Music::NWC2MusicXML - Convert NoteWorthy Composer 2 C<.nwc> score files to Music
 
 =head1 VERSION
 
-0.003.1
+0.003.2
 
 =head1 SYNOPSIS
 
@@ -587,7 +585,7 @@ __END__
 =item * MusicXML validation against the official DTD/XSD is not performed
 internally; use an external validator with C<--validate>.
 
-=item * Multi-voice C<RestChord> records are not yet emitted (Phase 4 item).
+=item * Slurs within the second voice of a split chord are not emitted.
 
 =back
 

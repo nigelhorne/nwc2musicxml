@@ -34,6 +34,7 @@ t/no404s.t
 t/path.t
 t/transaction.t
 t/triplets.t
+t/voices.t
 t/unit.t
 website/css/site.css
 website/html/api.html

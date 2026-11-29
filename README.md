@@ -4,7 +4,7 @@ Music::NWC2MusicXML - Convert NoteWorthy Composer 2 `.nwc` score files to MusicX
 
 ## Version
 
-0.003.1
+0.003.2
 
 ## Synopsis
 
@@ -247,7 +247,7 @@ Return the `Music::NWC2MusicXML::Diagnostics` instance.
 - Parallel batch processing is not implemented; files are converted sequentially.
 - MusicXML validation against the official DTD/XSD is not performed
 internally; use an external validator with `--validate`.
-- Multi-voice `RestChord` records are not yet emitted (Phase 4 item).
+- Slurs within the second voice of a split chord are not emitted.
 
 ## Dependencies
 
