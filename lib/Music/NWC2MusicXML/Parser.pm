@@ -160,7 +160,7 @@ Blessed C<Music::NWC2MusicXML::Parser> object.
  [ParserInit]
    diagnostics : Diagnostics
 
- (placeholder -- populate with Z calculus as implementation matures)
+ diagnostics' = diagnostics?  (a default Diagnostics is created when none is given)
 
 =cut
 
@@ -257,7 +257,9 @@ Issues warnings via C<diagnostics> for non-fatal issues (e.g. unknown records).
    ----------
    score!  : Score
 
- (placeholder)
+ Pre : nwctxt? is non-empty, has an NWCTXT header, and #records <= MAX_RECORDS
+ Post: every record maps to an Event or to a score-level setting;
+       unknown records inside a staff become UnsupportedEvent plus a warning
 
 =cut
 
@@ -963,6 +965,8 @@ __END__
 =head1 LIMITATIONS
 
 =over 4
+
+=item * Records of an unknown type that appear before the first C<AddStaff> are score-level settings (C<Editor>, C<Font>, C<PgMargins> and the like) and are skipped without a warning.  Unknown records inside a staff are kept as C<UnsupportedEvent> and warned about.
 
 =item * Note and Rest pitch/duration sub-field parsing is stubbed (Phase 2).
 

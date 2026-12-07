@@ -1277,7 +1277,7 @@ sub _emit_measure {
 	push @out, _emit_move('forward', $position - $cursor, $pad . $i, $i)
 		if @voices && $cursor < $position;
 
-	if ($bar_style eq 'MasterRepeatClose') {
+	if ($bar_style eq 'MasterRepeatClose' || $bar_style eq 'LocalRepeatClose') {
 		push @out, "${pad}${i}<barline location=\"right\">";
 		push @out, "${pad}${i}${i}<bar-style>light-heavy</bar-style>";
 		push @out, "${pad}${i}${i}<repeat direction=\"backward\"/>";
@@ -1286,7 +1286,7 @@ sub _emit_measure {
 		push @out, "${pad}${i}<barline location=\"right\">";
 		push @out, "${pad}${i}${i}<bar-style>light-light</bar-style>";
 		push @out, "${pad}${i}</barline>";
-	} elsif ($bar_style eq 'SectionClose' || $bar_style eq 'LocalRepeatClose') {
+	} elsif ($bar_style eq 'SectionClose') {
 		push @out, "${pad}${i}<barline location=\"right\">";
 		push @out, "${pad}${i}${i}<bar-style>light-heavy</bar-style>";
 		push @out, "${pad}${i}</barline>";

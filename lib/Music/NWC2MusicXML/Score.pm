@@ -240,7 +240,7 @@ Appends to C<_staves>.
    ---------
    staves' = staves ^ <staff?>
 
- (placeholder -- populate with Z calculus as implementation matures)
+ Post: staves' = staves ^ <staff?>  (existing staves unchanged, order kept)
 
 =cut
 
@@ -331,7 +331,8 @@ Arrayref of diagnostic strings (empty on success).
    ---------
    forall s : staves @ valid_staff(s)
 
- (placeholder)
+ Post: messages! = < m | s in staves, m in diagnostics(s) >
+       #messages! = 0 <=> forall s : staves @ valid_staff(s)
 
 =cut
 

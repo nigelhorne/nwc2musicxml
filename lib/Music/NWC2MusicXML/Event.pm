@@ -239,7 +239,8 @@ None.
    duration   : Q+  (non-negative rational)
    data       : DATA
 
- (placeholder -- populate with Z calculus as implementation matures)
+ Pre : type in MusicalTypes u MetadataTypes u {UnsupportedEvent}
+       start_time >= 0 /\ duration >= 0
 
 =cut
 
@@ -399,7 +400,12 @@ Arrayref C<[$num, $den]>.
 
 =head3 FORMAL SPECIFICATION
 
- (placeholder)
+ [RationalFromNWC]
+   base_dur? : BaseDur
+   dots?     : N
+   ----------
+   result!   : Q+
+   result! = base_value(base_dur?) * (2 - 1 / 2^dots?)
 
 =cut
 

@@ -253,7 +253,7 @@ Appends to C<_events> array.
    ---------
    events' = events ^ <event?>
 
- (placeholder)
+ Post: #events' = #events + 1
 
 =cut
 
