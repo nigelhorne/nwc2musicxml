@@ -1,6 +1,6 @@
 Revision history for Music-NWC2MusicXML
 
-0.003.3
+0.003.3	Mon Dec  7 08:56:32 AM EST 2026
 	[ Bug Fixes ]
 	- Parser: dotted tempo bases written by NWC as "Quarter Dotted" (unit
 	  first) were not recognised and fell back to a plain quarter note, so a

@@ -34,8 +34,6 @@ use version; our $VERSION = version->declare('0.003.3');
 # TODO: generate the repetitive path and mutant-killer test cases from tables
 #       instead of copying them
 # TODO: measure memory on very large scores; consider streaming the output
-# TODO: decide whether Object::Configure is worth a runtime dependency for
-#       one constructor call
 # ---------------------------------------------------------------------------
 
 use Carp qw(croak carp);
