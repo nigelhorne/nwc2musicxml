@@ -291,7 +291,7 @@ a.intra-dot:hover { color: #7700bb; }
 <button class="toggle" onclick="toggleTheme()">🌙 Toggle Theme</button>
 <h1>lib/Music/NWC2MusicXML/Diagnostics.pm</h1>
 <div class="nav"><a href="../../../../index.html">Index</a>
- <a href="Event.pm.html">Next ➡</a></div><div class='summary'>
+ <a href="../NWC2MusicXML.pm.html">Next ➡</a></div><div class='summary'>
 <strong>Structural Coverage (Approximate)</strong><p>
 TER1 (Statement): 98.78%<br>
 TER2 (Branch): 76.92%<br>
@@ -345,7 +345,7 @@ Approximate LCSAJ segments: 27<br>
 </span><span class="">    4: use warnings;
 </span><span class="">    5: use autodie qw(:all);
 </span><span class="">    6: 
-</span><span class="">    7: our $VERSION = &#39;0.003.2&#39;;
+</span><span class="">    7: our $VERSION = &#39;0.003.3&#39;;
 </span><span class="">    8: 
 </span><span class="">    9: use Carp qw(croak carp);
 </span><span class="">   10: use Readonly;
@@ -405,7 +405,7 @@ Approximate LCSAJ segments: 27<br>
 </span><span class="">   64: 
 </span><span class="">   65: =head1 VERSION
 </span><span class="">   66: 
-</span><span class="">   67: 0.003.2
+</span><span class="">   67: 0.003.3
 </span><span class="">   68: 
 </span><span class="">   69: =head1 SYNOPSIS
 </span><span class="">   70: 
@@ -543,7 +543,7 @@ Approximate LCSAJ segments: 27<br>
 </span><span class="">  202:  [DiagInfo]
 </span><span class="">  203:    DiagInfo == message : String
 </span><span class="">  204: 
-</span><span class="">  205:  (placeholder -- populate with Z calculus as implementation matures)
+</span><span class="">  205:  Post: message? is written to STDERR when level &gt;= normal
 </span><span class="">  206: 
 </span><span class="">  207: =cut
 </span><span class="">  208: 
@@ -616,13 +616,13 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </span><span class="">  246: 
 </span><span class="">  247: =head3 FORMAL SPECIFICATION
 </span><span class="">  248: 
-</span><span class="">  249:  (placeholder)
-</span><span class="">  250: 
-</span><span class="">  251: =cut
-</span><span class="">  252: 
-</span><span class="">  253: sub verbose {
-</span><span class="">  254: 	my ($self, $message) = @_;
-</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one).">  255: 	return $self if $self-&gt;{_level} &lt; $LOG_VERBOSE;
+</span><span class="">  249:  [DiagVerbose]
+</span><span class="">  250:    message? : String
+</span><span class="">  251:    ----------
+</span><span class="">  252:    Post: message? is written to STDERR when level &gt;= verbose
+</span><span class="">  253: 
+</span><span class="">  254: =cut
+</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one).">  255: 
 </span>
 					<details class="mutant-details">
 					<summary>Mutants (Total: 5, Killed: 2, Survived: 3)</summary>
@@ -652,49 +652,49 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </pre>
 								</div>
 							</li></ul></details>
-<span class="">  256: 	print STDERR $message, &quot;\n&quot;;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  257: 	return $self;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  258: }
-</span><span class="">  259: 
-</span><span class="">  260: =head2 debug
-</span><span class="">  261: 
-</span><span class="">  262: Log a debug trace (emitted only at C&lt;debug&gt; level).
-</span><span class="">  263: 
-</span><span class="">  264: =head3 Purpose
-</span><span class="">  265: 
-</span><span class="">  266: Emit low-level pipeline tracing for developer use.
-</span><span class="">  267: 
-</span><span class="">  268: =head3 Arguments
-</span><span class="">  269: 
-</span><span class="">  270: =over 4
-</span><span class="">  271: 
-</span><span class="">  272: =item C&lt;message&gt; -- the text to emit.
-</span><span class="">  273: 
-</span><span class="">  274: =back
-</span><span class="">  275: 
-</span><span class="">  276: =head3 Returns
-</span><span class="">  277: 
-</span><span class="">  278: C&lt;$self&gt;.
-</span><span class="">  279: 
-</span><span class="">  280: =head3 API SPECIFICATION
-</span><span class="">  281: 
-</span><span class="">  282: =head4 Input
-</span><span class="">  283: 
-</span><span class="">  284:     message : SCALAR (required)
-</span><span class="">  285: 
-</span><span class="">  286: =head4 Output
-</span><span class="">  287: 
-</span><span class="">  288:     $self (Music::NWC2MusicXML::Diagnostics)
-</span><span class="">  289: 
-</span><span class="">  290: =head3 FORMAL SPECIFICATION
-</span><span class="">  291: 
-</span><span class="">  292:  (placeholder)
-</span><span class="">  293: 
-</span><span class="">  294: =cut
-</span><span class="">  295: 
-</span><span class="">  296: sub debug {
-</span><span class="">  297: 	my ($self, $message) = @_;
-</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one).">  298: 	return $self if $self-&gt;{_level} &lt; $LOG_DEBUG;
+<span class="">  256: sub verbose {
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  257: 	my ($self, $message) = @_;
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  258: 	return $self if $self-&gt;{_level} &lt; $LOG_VERBOSE;
+</span><span class="">  259: 	print STDERR $message, &quot;\n&quot;;
+</span><span class="">  260: 	return $self;
+</span><span class="">  261: }
+</span><span class="">  262: 
+</span><span class="">  263: =head2 debug
+</span><span class="">  264: 
+</span><span class="">  265: Log a debug trace (emitted only at C&lt;debug&gt; level).
+</span><span class="">  266: 
+</span><span class="">  267: =head3 Purpose
+</span><span class="">  268: 
+</span><span class="">  269: Emit low-level pipeline tracing for developer use.
+</span><span class="">  270: 
+</span><span class="">  271: =head3 Arguments
+</span><span class="">  272: 
+</span><span class="">  273: =over 4
+</span><span class="">  274: 
+</span><span class="">  275: =item C&lt;message&gt; -- the text to emit.
+</span><span class="">  276: 
+</span><span class="">  277: =back
+</span><span class="">  278: 
+</span><span class="">  279: =head3 Returns
+</span><span class="">  280: 
+</span><span class="">  281: C&lt;$self&gt;.
+</span><span class="">  282: 
+</span><span class="">  283: =head3 API SPECIFICATION
+</span><span class="">  284: 
+</span><span class="">  285: =head4 Input
+</span><span class="">  286: 
+</span><span class="">  287:     message : SCALAR (required)
+</span><span class="">  288: 
+</span><span class="">  289: =head4 Output
+</span><span class="">  290: 
+</span><span class="">  291:     $self (Music::NWC2MusicXML::Diagnostics)
+</span><span class="">  292: 
+</span><span class="">  293: =head3 FORMAL SPECIFICATION
+</span><span class="">  294: 
+</span><span class="">  295:  [DiagDebug]
+</span><span class="">  296:    message? : String
+</span><span class="">  297:    ----------
+</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one).">  298:    Post: &#39;[DEBUG] &#39; ^ message? is written to STDERR when level = debug
 </span>
 					<details class="mutant-details">
 					<summary>Mutants (Total: 5, Killed: 2, Survived: 3)</summary>
@@ -724,245 +724,245 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </pre>
 								</div>
 							</li></ul></details>
-<span class="">  299: 	print STDERR &#39;[DEBUG] &#39;, $message, &quot;\n&quot;;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  300: 	return $self;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  301: }
-</span><span class="">  302: 
-</span><span class="">  303: =head2 warn_unsupported
-</span><span class="">  304: 
-</span><span class="">  305: Record a warning for an unsupported NWC object.
-</span><span class="">  306: 
-</span><span class="">  307: =head3 Purpose
+<span class="">  299: 
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  300: =cut
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  301: 
+</span><span class="">  302: sub debug {
+</span><span class="">  303: 	my ($self, $message) = @_;
+</span><span class="">  304: 	return $self if $self-&gt;{_level} &lt; $LOG_DEBUG;
+</span><span class="">  305: 	print STDERR &#39;[DEBUG] &#39;, $message, &quot;\n&quot;;
+</span><span class="">  306: 	return $self;
+</span><span class="">  307: }
 </span><span class="">  308: 
-</span><span class="">  309: Called when the parser or generator encounters an NWC object it cannot
-</span><span class="">  310: represent in MusicXML.  The warning is added to the internal list and, if
-</span><span class="">  311: a C&lt;warnings_fh&gt; was supplied, written immediately to that handle.
+</span><span class="">  309: =head2 warn_unsupported
+</span><span class="">  310: 
+</span><span class="">  311: Record a warning for an unsupported NWC object.
 </span><span class="">  312: 
-</span><span class="">  313: =head3 Arguments
+</span><span class="">  313: =head3 Purpose
 </span><span class="">  314: 
-</span><span class="">  315: Named parameters (hashref or flat list):
-</span><span class="">  316: 
-</span><span class="">  317: =over 4
+</span><span class="">  315: Called when the parser or generator encounters an NWC object it cannot
+</span><span class="">  316: represent in MusicXML.  The warning is added to the internal list and, if
+</span><span class="">  317: a C&lt;warnings_fh&gt; was supplied, written immediately to that handle.
 </span><span class="">  318: 
-</span><span class="">  319: =item C&lt;file&gt;   -- input filename (string, required).
+</span><span class="">  319: =head3 Arguments
 </span><span class="">  320: 
-</span><span class="">  321: =item C&lt;staff&gt;  -- staff name or number (string, required).
+</span><span class="">  321: Named parameters (hashref or flat list):
 </span><span class="">  322: 
-</span><span class="">  323: =item C&lt;pos&gt;    -- measure:beat position string (string, optional).
+</span><span class="">  323: =over 4
 </span><span class="">  324: 
-</span><span class="">  325: =item C&lt;object&gt; -- NWC object type name (string, required).
+</span><span class="">  325: =item C&lt;file&gt;   -- input filename (string, required).
 </span><span class="">  326: 
-</span><span class="">  327: =item C&lt;reason&gt; -- human-readable reason (string, optional).
+</span><span class="">  327: =item C&lt;staff&gt;  -- staff name or number (string, required).
 </span><span class="">  328: 
-</span><span class="">  329: =back
+</span><span class="">  329: =item C&lt;pos&gt;    -- measure:beat position string (string, optional).
 </span><span class="">  330: 
-</span><span class="">  331: =head3 Returns
+</span><span class="">  331: =item C&lt;object&gt; -- NWC object type name (string, required).
 </span><span class="">  332: 
-</span><span class="">  333: C&lt;$self&gt;.
+</span><span class="">  333: =item C&lt;reason&gt; -- human-readable reason (string, optional).
 </span><span class="">  334: 
-</span><span class="">  335: =head3 Side Effects
+</span><span class="">  335: =back
 </span><span class="">  336: 
-</span><span class="">  337: Increments the internal warning counter.  Writes to C&lt;warnings_fh&gt; if set.
+</span><span class="">  337: =head3 Returns
 </span><span class="">  338: 
-</span><span class="">  339: =head3 Usage Example
+</span><span class="">  339: C&lt;$self&gt;.
 </span><span class="">  340: 
-</span><span class="">  341:     $diag-&gt;warn_unsupported(
-</span><span class="">  342:         file   =&gt; &#39;Pilgrim.nwc&#39;,
-</span><span class="">  343:         staff  =&gt; &#39;Violin I&#39;,
-</span><span class="">  344:         pos    =&gt; &#39;12:1&#39;,
-</span><span class="">  345:         object =&gt; &#39;UserTool&#39;,
-</span><span class="">  346:         reason =&gt; &#39;No MusicXML equivalent&#39;,
-</span><span class="">  347:     );
-</span><span class="">  348: 
-</span><span class="">  349: =head3 API SPECIFICATION
-</span><span class="">  350: 
-</span><span class="">  351: =head4 Input
-</span><span class="">  352: 
-</span><span class="">  353:     file   : SCALAR (required)
-</span><span class="">  354:     staff  : SCALAR (required)
-</span><span class="">  355:     pos    : SCALAR (optional, default =&gt; &#39;?&#39;)
-</span><span class="">  356:     object : SCALAR (required)
-</span><span class="">  357:     reason : SCALAR (optional, default =&gt; &#39;unknown&#39;)
+</span><span class="">  341: =head3 Side Effects
+</span><span class="">  342: 
+</span><span class="">  343: Increments the internal warning counter.  Writes to C&lt;warnings_fh&gt; if set.
+</span><span class="">  344: 
+</span><span class="">  345: =head3 Usage Example
+</span><span class="">  346: 
+</span><span class="">  347:     $diag-&gt;warn_unsupported(
+</span><span class="">  348:         file   =&gt; &#39;Pilgrim.nwc&#39;,
+</span><span class="">  349:         staff  =&gt; &#39;Violin I&#39;,
+</span><span class="">  350:         pos    =&gt; &#39;12:1&#39;,
+</span><span class="">  351:         object =&gt; &#39;UserTool&#39;,
+</span><span class="">  352:         reason =&gt; &#39;No MusicXML equivalent&#39;,
+</span><span class="">  353:     );
+</span><span class="">  354: 
+</span><span class="">  355: =head3 API SPECIFICATION
+</span><span class="">  356: 
+</span><span class="">  357: =head4 Input
 </span><span class="">  358: 
-</span><span class="">  359: =head4 Output
-</span><span class="">  360: 
-</span><span class="">  361:     $self (Music::NWC2MusicXML::Diagnostics)
-</span><span class="">  362: 
-</span><span class="">  363: =head3 MESSAGES
+</span><span class="">  359:     file   : SCALAR (required)
+</span><span class="">  360:     staff  : SCALAR (required)
+</span><span class="">  361:     pos    : SCALAR (optional, default =&gt; &#39;?&#39;)
+</span><span class="">  362:     object : SCALAR (required)
+</span><span class="">  363:     reason : SCALAR (optional, default =&gt; &#39;unknown&#39;)
 </span><span class="">  364: 
-</span><span class="">  365: | Code                    | Resolution                         |
-</span><span class="">  366: |-------------------------|------------------------------------|
-</span><span class="">  367: | warn_unsupported_obj    | NWC object has no MusicXML mapping |
+</span><span class="">  365: =head4 Output
+</span><span class="">  366: 
+</span><span class="">  367:     $self (Music::NWC2MusicXML::Diagnostics)
 </span><span class="">  368: 
-</span><span class="">  369: =head3 FORMAL SPECIFICATION
+</span><span class="">  369: =head3 MESSAGES
 </span><span class="">  370: 
-</span><span class="">  371:  (placeholder)
-</span><span class="">  372: 
-</span><span class="">  373: =cut
+</span><span class="">  371: | Code                    | Resolution                         |
+</span><span class="">  372: |-------------------------|------------------------------------|
+</span><span class="">  373: | warn_unsupported_obj    | NWC object has no MusicXML mapping |
 </span><span class="">  374: 
-</span><span class="">  375: sub warn_unsupported {
-</span><span class="">  376: 	my ($self, %input) = @_;
-</span><span class="">  377: 	my $args = validate_strict(
-</span><span class="">  378: 		schema =&gt; {
-</span><span class="">  379: 			file   =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  380: 			staff  =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  381: 			pos    =&gt; { type =&gt; &#39;scalar&#39;, optional =&gt; 1, default =&gt; &#39;?&#39; },
-</span><span class="">  382: 			object =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  383: 			reason =&gt; { type =&gt; &#39;scalar&#39;, optional =&gt; 1, default =&gt; &#39;unknown&#39; },
-</span><span class="">  384: 		},
-</span><span class="">  385: 		input =&gt; \%input,
-</span><span class="">  386: 	);
-</span><span class="">  387: 	croak $@ unless defined $args;
-</span><span class="">  388: 
-</span><span class="">  389: 	my $msg = _fmt_msg(&#39;warn_unsupported_obj&#39;,
-</span><span class="">  390: 		$args-&gt;{file}, $args-&gt;{staff}, $args-&gt;{pos}, $args-&gt;{object}, $args-&gt;{reason});
-</span><span class="">  391: 
-</span><span class="">  392: 	$self-&gt;_record_warning($msg);
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  393: 	return $self;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  394: }
-</span><span class="">  395: 
-</span><span class="">  396: =head2 warn_approximate
+</span><span class="">  375: =head3 FORMAL SPECIFICATION
+</span><span class="">  376: 
+</span><span class="">  377:  [WarnUnsupported]
+</span><span class="">  378:    file?, staff?, object? : String
+</span><span class="">  379:    ----------
+</span><span class="">  380:    Post: warnings&#39; = warnings ^ &lt;msg&gt;  /\  counts.warnings&#39; = counts.warnings + 1
+</span><span class="">  381: 
+</span><span class="">  382: =cut
+</span><span class="">  383: 
+</span><span class="">  384: sub warn_unsupported {
+</span><span class="">  385: 	my ($self, %input) = @_;
+</span><span class="">  386: 	my $args = validate_strict(
+</span><span class="">  387: 		schema =&gt; {
+</span><span class="">  388: 			file   =&gt; { type =&gt; &#39;scalar&#39; },
+</span><span class="">  389: 			staff  =&gt; { type =&gt; &#39;scalar&#39; },
+</span><span class="">  390: 			pos    =&gt; { type =&gt; &#39;scalar&#39;, optional =&gt; 1, default =&gt; &#39;?&#39; },
+</span><span class="">  391: 			object =&gt; { type =&gt; &#39;scalar&#39; },
+</span><span class="">  392: 			reason =&gt; { type =&gt; &#39;scalar&#39;, optional =&gt; 1, default =&gt; &#39;unknown&#39; },
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  393: 		},
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  394: 		input =&gt; \%input,
+</span><span class="">  395: 	);
+</span><span class="">  396: 	croak $@ unless defined $args;
 </span><span class="">  397: 
-</span><span class="">  398: Record a warning that an NWC feature was approximated.
-</span><span class="">  399: 
-</span><span class="">  400: =head3 Purpose
-</span><span class="">  401: 
-</span><span class="">  402: Called when an NWC feature maps only approximately to a MusicXML construct.
-</span><span class="">  403: 
-</span><span class="">  404: =head3 Arguments
-</span><span class="">  405: 
-</span><span class="">  406: Named parameters: C&lt;file&gt;, C&lt;staff&gt;, C&lt;pos&gt;, C&lt;feature&gt;, C&lt;approximation&gt;.
-</span><span class="">  407: 
-</span><span class="">  408: =head3 Returns
-</span><span class="">  409: 
-</span><span class="">  410: C&lt;$self&gt;.
-</span><span class="">  411: 
-</span><span class="">  412: =head3 API SPECIFICATION
-</span><span class="">  413: 
-</span><span class="">  414: =head4 Input
-</span><span class="">  415: 
-</span><span class="">  416:     file          : SCALAR (required)
-</span><span class="">  417:     staff         : SCALAR (required)
-</span><span class="">  418:     pos           : SCALAR (optional)
-</span><span class="">  419:     feature       : SCALAR (required)
-</span><span class="">  420:     approximation : SCALAR (required)
-</span><span class="">  421: 
-</span><span class="">  422: =head4 Output
-</span><span class="">  423: 
-</span><span class="">  424:     $self
-</span><span class="">  425: 
-</span><span class="">  426: =head3 FORMAL SPECIFICATION
-</span><span class="">  427: 
-</span><span class="">  428:  (placeholder)
-</span><span class="">  429: 
-</span><span class="">  430: =cut
-</span><span class="">  431: 
-</span><span class="">  432: sub warn_approximate {
-</span><span class="">  433: 	my ($self, %input) = @_;
-</span><span class="">  434: 	my $args = validate_strict(
-</span><span class="">  435: 		schema =&gt; {
-</span><span class="">  436: 			file          =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  437: 			staff         =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  438: 			pos           =&gt; { type =&gt; &#39;scalar&#39;, optional =&gt; 1, default =&gt; &#39;?&#39; },
-</span><span class="">  439: 			feature       =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  440: 			approximation =&gt; { type =&gt; &#39;scalar&#39; },
-</span><span class="">  441: 		},
-</span><span class="">  442: 		input =&gt; \%input,
-</span><span class="">  443: 	);
-</span><span class="">  444: 	croak $@ unless defined $args;
-</span><span class="">  445: 
-</span><span class="">  446: 	my $msg = _fmt_msg(&#39;warn_approx_feature&#39;,
-</span><span class="">  447: 		$args-&gt;{file}, $args-&gt;{staff}, $args-&gt;{pos},
-</span><span class="">  448: 		$args-&gt;{feature}, $args-&gt;{approximation});
-</span><span class="">  449: 
-</span><span class="">  450: 	$self-&gt;_record_warning($msg);
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  451: 	return $self;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  452: }
-</span><span class="">  453: 
-</span><span class="">  454: =head2 count
-</span><span class="">  455: 
-</span><span class="">  456: Update the batch summary counters.
+</span><span class="">  398: 	my $msg = _fmt_msg(&#39;warn_unsupported_obj&#39;,
+</span><span class="">  399: 		$args-&gt;{file}, $args-&gt;{staff}, $args-&gt;{pos}, $args-&gt;{object}, $args-&gt;{reason});
+</span><span class="">  400: 
+</span><span class="">  401: 	$self-&gt;_record_warning($msg);
+</span><span class="">  402: 	return $self;
+</span><span class="">  403: }
+</span><span class="">  404: 
+</span><span class="">  405: =head2 warn_approximate
+</span><span class="">  406: 
+</span><span class="">  407: Record a warning that an NWC feature was approximated.
+</span><span class="">  408: 
+</span><span class="">  409: =head3 Purpose
+</span><span class="">  410: 
+</span><span class="">  411: Called when an NWC feature maps only approximately to a MusicXML construct.
+</span><span class="">  412: 
+</span><span class="">  413: =head3 Arguments
+</span><span class="">  414: 
+</span><span class="">  415: Named parameters: C&lt;file&gt;, C&lt;staff&gt;, C&lt;pos&gt;, C&lt;feature&gt;, C&lt;approximation&gt;.
+</span><span class="">  416: 
+</span><span class="">  417: =head3 Returns
+</span><span class="">  418: 
+</span><span class="">  419: C&lt;$self&gt;.
+</span><span class="">  420: 
+</span><span class="">  421: =head3 API SPECIFICATION
+</span><span class="">  422: 
+</span><span class="">  423: =head4 Input
+</span><span class="">  424: 
+</span><span class="">  425:     file          : SCALAR (required)
+</span><span class="">  426:     staff         : SCALAR (required)
+</span><span class="">  427:     pos           : SCALAR (optional)
+</span><span class="">  428:     feature       : SCALAR (required)
+</span><span class="">  429:     approximation : SCALAR (required)
+</span><span class="">  430: 
+</span><span class="">  431: =head4 Output
+</span><span class="">  432: 
+</span><span class="">  433:     $self
+</span><span class="">  434: 
+</span><span class="">  435: =head3 FORMAL SPECIFICATION
+</span><span class="">  436: 
+</span><span class="">  437:  [WarnApproximate]
+</span><span class="">  438:    file?, staff?, feature?, approximation? : String
+</span><span class="">  439:    ----------
+</span><span class="">  440:    Post: warnings&#39; = warnings ^ &lt;msg&gt;  /\  counts.warnings&#39; = counts.warnings + 1
+</span><span class="">  441: 
+</span><span class="">  442: =cut
+</span><span class="">  443: 
+</span><span class="">  444: sub warn_approximate {
+</span><span class="">  445: 	my ($self, %input) = @_;
+</span><span class="">  446: 	my $args = validate_strict(
+</span><span class="">  447: 		schema =&gt; {
+</span><span class="">  448: 			file          =&gt; { type =&gt; &#39;scalar&#39; },
+</span><span class="">  449: 			staff         =&gt; { type =&gt; &#39;scalar&#39; },
+</span><span class="">  450: 			pos           =&gt; { type =&gt; &#39;scalar&#39;, optional =&gt; 1, default =&gt; &#39;?&#39; },
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  451: 			feature       =&gt; { type =&gt; &#39;scalar&#39; },
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  452: 			approximation =&gt; { type =&gt; &#39;scalar&#39; },
+</span><span class="">  453: 		},
+</span><span class="">  454: 		input =&gt; \%input,
+</span><span class="">  455: 	);
+</span><span class="">  456: 	croak $@ unless defined $args;
 </span><span class="">  457: 
-</span><span class="">  458: =head3 Purpose
-</span><span class="">  459: 
-</span><span class="">  460: Called by the top-level converter to track per-file outcomes.
+</span><span class="">  458: 	my $msg = _fmt_msg(&#39;warn_approx_feature&#39;,
+</span><span class="">  459: 		$args-&gt;{file}, $args-&gt;{staff}, $args-&gt;{pos},
+</span><span class="">  460: 		$args-&gt;{feature}, $args-&gt;{approximation});
 </span><span class="">  461: 
-</span><span class="">  462: =head3 Arguments
-</span><span class="">  463: 
-</span><span class="">  464: Named parameter: C&lt;outcome&gt; -- one of C&lt;processed&gt;, C&lt;successful&gt;,
-</span><span class="">  465: C&lt;warnings&gt;, C&lt;failed&gt;.
-</span><span class="">  466: 
-</span><span class="">  467: =head3 Returns
-</span><span class="">  468: 
-</span><span class="">  469: C&lt;$self&gt;.
-</span><span class="">  470: 
-</span><span class="">  471: =head3 API SPECIFICATION
-</span><span class="">  472: 
-</span><span class="">  473: =head4 Input
-</span><span class="">  474: 
-</span><span class="">  475:     outcome : SCALAR (required)
-</span><span class="">  476:                 -- Valid domain (4 values only, case-sensitive):
-</span><span class="">  477:                 --   &#39;processed&#39;, &#39;successful&#39;, &#39;warnings&#39;, &#39;failed&#39;
-</span><span class="">  478:                 -- Invalid: undef, &#39;&#39; (empty), wrong-case (&#39;Processed&#39;), any other
-</span><span class="">  479:                 --   string -&gt; croak error_internal &#39;Unknown counter: ...&#39;
+</span><span class="">  462: 	$self-&gt;_record_warning($msg);
+</span><span class="">  463: 	return $self;
+</span><span class="">  464: }
+</span><span class="">  465: 
+</span><span class="">  466: =head2 count
+</span><span class="">  467: 
+</span><span class="">  468: Update the batch summary counters.
+</span><span class="">  469: 
+</span><span class="">  470: =head3 Purpose
+</span><span class="">  471: 
+</span><span class="">  472: Called by the top-level converter to track per-file outcomes.
+</span><span class="">  473: 
+</span><span class="">  474: =head3 Arguments
+</span><span class="">  475: 
+</span><span class="">  476: Named parameter: C&lt;outcome&gt; -- one of C&lt;processed&gt;, C&lt;successful&gt;,
+</span><span class="">  477: C&lt;warnings&gt;, C&lt;failed&gt;.
+</span><span class="">  478: 
+</span><span class="">  479: =head3 Returns
 </span><span class="">  480: 
-</span><span class="">  481: =head4 Output
+</span><span class="">  481: C&lt;$self&gt;.
 </span><span class="">  482: 
-</span><span class="">  483:     $self
+</span><span class="">  483: =head3 API SPECIFICATION
 </span><span class="">  484: 
-</span><span class="">  485: =head3 FORMAL SPECIFICATION
+</span><span class="">  485: =head4 Input
 </span><span class="">  486: 
-</span><span class="">  487:  (placeholder)
-</span><span class="">  488: 
-</span><span class="">  489: =cut
-</span><span class="">  490: 
-</span><span class="">  491: sub count {
-</span><span class="">  492: 	my ($self, %input) = @_;
-</span><span class="">  493: 	my $args = validate_strict(
-</span><span class="">  494: 		schema =&gt; { outcome =&gt; { type =&gt; &#39;scalar&#39; } },
-</span><span class="">  495: 		input  =&gt; \%input,
-</span><span class="">  496: 	);
-</span><span class="">  497: 	croak $@ unless defined $args;
+</span><span class="">  487:     outcome : SCALAR (required)
+</span><span class="">  488:                 -- Valid domain (4 values only, case-sensitive):
+</span><span class="">  489:                 --   &#39;processed&#39;, &#39;successful&#39;, &#39;warnings&#39;, &#39;failed&#39;
+</span><span class="">  490:                 -- Invalid: undef, &#39;&#39; (empty), wrong-case (&#39;Processed&#39;), any other
+</span><span class="">  491:                 --   string -&gt; croak error_internal &#39;Unknown counter: ...&#39;
+</span><span class="">  492: 
+</span><span class="">  493: =head4 Output
+</span><span class="">  494: 
+</span><span class="">  495:     $self
+</span><span class="">  496: 
+</span><span class="">  497: =head3 FORMAL SPECIFICATION
 </span><span class="">  498: 
-</span><span class="">  499: 	croak _fmt_msg(&#39;error_internal&#39;, &#39;Unknown counter: &#39; . $args-&gt;{outcome})
-</span><span class="">  500: 		unless exists $self-&gt;{_counts}{ $args-&gt;{outcome} };
-</span><span class="">  501: 
-</span><span class="">  502: 	$self-&gt;{_counts}{ $args-&gt;{outcome} }++;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  503: 	return $self;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  504: }
+</span><span class="">  499:  [Count]
+</span><span class="">  500:    outcome? : {processed, successful, warnings, failed}
+</span><span class="">  501:    ----------
+</span><span class="">  502:    Post: counts&#39;(outcome?) = counts(outcome?) + 1
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  503: 
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  504: =cut
 </span><span class="">  505: 
-</span><span class="">  506: =head2 summary
-</span><span class="">  507: 
-</span><span class="">  508: Print the batch processing summary.
-</span><span class="">  509: 
-</span><span class="">  510: =head3 Purpose
-</span><span class="">  511: 
-</span><span class="">  512: Emits the Files processed / Successful / Warnings / Failed summary to STDERR
-</span><span class="">  513: at the end of a batch run.
-</span><span class="">  514: 
-</span><span class="">  515: =head3 Returns
+</span><span class="">  506: sub count {
+</span><span class="">  507: 	my ($self, %input) = @_;
+</span><span class="">  508: 	my $args = validate_strict(
+</span><span class="">  509: 		schema =&gt; { outcome =&gt; { type =&gt; &#39;scalar&#39; } },
+</span><span class="">  510: 		input  =&gt; \%input,
+</span><span class="">  511: 	);
+</span><span class="">  512: 	croak $@ unless defined $args;
+</span><span class="">  513: 
+</span><span class="">  514: 	croak _fmt_msg(&#39;error_internal&#39;, &#39;Unknown counter: &#39; . $args-&gt;{outcome})
+</span><span class="">  515: 		unless exists $self-&gt;{_counts}{ $args-&gt;{outcome} };
 </span><span class="">  516: 
-</span><span class="">  517: C&lt;$self&gt;.
-</span><span class="">  518: 
-</span><span class="">  519: =head3 API SPECIFICATION
+</span><span class="">  517: 	$self-&gt;{_counts}{ $args-&gt;{outcome} }++;
+</span><span class="">  518: 	return $self;
+</span><span class="">  519: }
 </span><span class="">  520: 
-</span><span class="">  521: =head4 Input
+</span><span class="">  521: =head2 summary
 </span><span class="">  522: 
-</span><span class="">  523:     (none)
+</span><span class="">  523: Print the batch processing summary.
 </span><span class="">  524: 
-</span><span class="">  525: =head4 Output
+</span><span class="">  525: =head3 Purpose
 </span><span class="">  526: 
-</span><span class="">  527:     $self
-</span><span class="">  528: 
-</span><span class="">  529: =head3 FORMAL SPECIFICATION
-</span><span class="">  530: 
-</span><span class="">  531:  (placeholder)
-</span><span class="">  532: 
-</span><span class="">  533: =cut
-</span><span class="">  534: 
-</span><span class="">  535: sub summary {
-</span><span class="">  536: 	my ($self) = @_;
-</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one). Boolean logic mutation survived. Add tests covering both true and false paths. Return value mutation survived. Add tests asserting exact return values.">  537: 	return $self if $self-&gt;{_level} &lt; $LOG_NORMAL;
+</span><span class="">  527: Emits the Files processed / Successful / Warnings / Failed summary to STDERR
+</span><span class="">  528: at the end of a batch run.
+</span><span class="">  529: 
+</span><span class="">  530: =head3 Returns
+</span><span class="">  531: 
+</span><span class="">  532: C&lt;$self&gt;.
+</span><span class="">  533: 
+</span><span class="">  534: =head3 API SPECIFICATION
+</span><span class="">  535: 
+</span><span class="">  536: =head4 Input
+</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one). Boolean logic mutation survived. Add tests covering both true and false paths. Return value mutation survived. Add tests asserting exact return values.">  537: 
 </span>
 					<details class="mutant-details">
 					<summary>Mutants (Total: 5, Killed: 0, Survived: 5)</summary>
@@ -1008,60 +1008,60 @@ is( func(INPUT), EXPECTED, &#39;Verify correct return value&#39; );
 </pre>
 								</div>
 							</li></ul></details>
-<span class="">  538: 	my $c = $self-&gt;{_counts};
-</span><span class="">  539: 	print STDERR _fmt_msg(&#39;info_summary&#39;,
-</span><span class="">  540: 		$c-&gt;{processed}, $c-&gt;{successful}, $c-&gt;{warnings}, $c-&gt;{failed}), &quot;\n&quot;;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  541: 	return $self;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  542: }
+<span class="">  538:     (none)
+</span><span class="">  539: 
+</span><span class="">  540: =head4 Output
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  541: 
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  542:     $self
 </span><span class="">  543: 
-</span><span class="">  544: =head2 warnings
+</span><span class="">  544: =head3 FORMAL SPECIFICATION
 </span><span class="">  545: 
-</span><span class="">  546: Return an arrayref of all collected warning strings.
-</span><span class="">  547: 
-</span><span class="">  548: =head3 Returns
-</span><span class="">  549: 
-</span><span class="">  550: Arrayref of strings.
-</span><span class="">  551: 
-</span><span class="">  552: =head3 API SPECIFICATION
-</span><span class="">  553: 
-</span><span class="">  554: =head4 Input
-</span><span class="">  555: 
-</span><span class="">  556:     (none)
-</span><span class="">  557: 
-</span><span class="">  558: =head4 Output
+</span><span class="">  546:  [Summary]
+</span><span class="">  547:    Post: a summary line built from counts is written to STDERR; counts unchanged
+</span><span class="">  548: 
+</span><span class="">  549: =cut
+</span><span class="">  550: 
+</span><span class="">  551: sub summary {
+</span><span class="">  552: 	my ($self) = @_;
+</span><span class="">  553: 	return $self if $self-&gt;{_level} &lt; $LOG_NORMAL;
+</span><span class="">  554: 	my $c = $self-&gt;{_counts};
+</span><span class="">  555: 	print STDERR _fmt_msg(&#39;info_summary&#39;,
+</span><span class="">  556: 		$c-&gt;{processed}, $c-&gt;{successful}, $c-&gt;{warnings}, $c-&gt;{failed}), &quot;\n&quot;;
+</span><span class="">  557: 	return $self;
+</span><span class="">  558: }
 </span><span class="">  559: 
-</span><span class="">  560:     arrayref of SCALAR
+</span><span class="">  560: =head2 warnings
 </span><span class="">  561: 
-</span><span class="">  562: =cut
+</span><span class="">  562: Return an arrayref of all collected warning strings.
 </span><span class="">  563: 
-</span><span class="">  564: sub warnings {
-</span><span class="">  565: 	my ($self) = @_;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  566: 	return $self-&gt;{_warnings};
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  567: }
-</span><span class="">  568: 
-</span><span class="">  569: =head2 has_warnings
-</span><span class="">  570: 
-</span><span class="">  571: Return true if any warnings have been collected.
-</span><span class="">  572: 
-</span><span class="">  573: =cut
-</span><span class="">  574: 
-</span><span class="">  575: sub has_warnings {
-</span><span class="">  576: 	my ($self) = @_;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  577: 	return scalar @{ $self-&gt;{_warnings} } &gt; 0;
-</span><p> <b> Mutants (Total: 5, Killed: 5, Survived: 0)</b><p><span class="">  578: }
+</span><span class="">  564: =head3 Returns
+</span><span class="">  565: 
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  566: Arrayref of strings.
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  567: 
+</span><span class="">  568: =head3 API SPECIFICATION
+</span><span class="">  569: 
+</span><span class="">  570: =head4 Input
+</span><span class="">  571: 
+</span><span class="">  572:     (none)
+</span><span class="">  573: 
+</span><span class="">  574: =head4 Output
+</span><span class="">  575: 
+</span><span class="">  576:     arrayref of SCALAR
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  577: 
+</span><p> <b> Mutants (Total: 5, Killed: 5, Survived: 0)</b><p><span class="">  578: =cut
 </span><span class="">  579: 
-</span><span class="">  580: # ---------------------------------------------------------------------------
-</span><span class="">  581: # Private helpers
-</span><span class="">  582: # ---------------------------------------------------------------------------
-</span><span class="">  583: 
-</span><span class="">  584: sub _record_warning {
-</span><span class=""><span class="lcsaj-tip"><span class="lcsaj-dot">●</span><span class="lcsaj-tip-text">585 → 588 → 591</span></span>  585: 	my ($self, $msg) = @_;
-</span><span class="">  586: 	push @{ $self-&gt;{_warnings} }, $msg;
-</span><span class="">  587: 	$self-&gt;{_counts}{warnings}++;
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  588: 	if (defined $self-&gt;{_warnings_fh}) {
-</span><p> <b> Mutants (Total: 1, Killed: 1, Survived: 0)</b><p><span class="">  589: 		print { $self-&gt;{_warnings_fh} } &#39;WARNING: &#39;, $msg, &quot;\n&quot;;
-</span><span class="">  590: 	}
-</span><span class="survived-3 tooltip" data-tooltip="Mutation survived. Add targeted tests to validate this branch. Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one)."><span class="lcsaj-tip"><span class="lcsaj-dot">●</span><span class="lcsaj-tip-text">591 → 591 → 594</span></span>  591: 	if ($self-&gt;{_level} &gt;= $LOG_NORMAL) {
+</span><span class="">  580: sub warnings {
+</span><span class="">  581: 	my ($self) = @_;
+</span><span class="">  582: 	return $self-&gt;{_warnings};
+</span><span class="">  583: }
+</span><span class="">  584: 
+</span><span class="">  585: =head2 has_warnings
+</span><span class="">  586: 
+</span><span class="">  587: Return true if any warnings have been collected.
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  588: 
+</span><p> <b> Mutants (Total: 1, Killed: 1, Survived: 0)</b><p><span class="">  589: =cut
+</span><span class="">  590: 
+</span><span class="survived-3 tooltip" data-tooltip="Mutation survived. Add targeted tests to validate this branch. Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one).">  591: sub has_warnings {
 </span>
 					<details class="mutant-details">
 					<summary>Mutants (Total: 4, Killed: 0, Survived: 4)</summary>
@@ -1092,64 +1092,80 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 								</div>
 							</li><li><b>COND_INV_591_2: Invert condition if to unless</b><br>MEDIUM: Add tests asserting both true and false outcomes
 </li></ul></details>
-<span class="">  592: 		print STDERR &#39;WARNING: &#39;, $msg, &quot;\n&quot;;
-</span><span class="">  593: 	}
-</span><span class="">  594: 	return;
-</span><span class="">  595: }
-</span><span class="">  596: 
-</span><span class="">  597: # Class-level helper; not a method so it can be called before construction.
-</span><span class="">  598: sub _fmt_msg {
-</span><span class="">  599: 	my ($key, @args) = @_;
-</span><span class="">  600: 	croak &quot;Unknown message key: $key&quot; unless exists $MESSAGES{$key};
-</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  601: 	return sprintf $MESSAGES{$key}, @args;
-</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  602: }
-</span><span class="">  603: 
-</span><span class="">  604: 1;
-</span><span class="">  605: 
-</span><span class="">  606: __END__
-</span><span class="">  607: 
-</span><span class="">  608: =head1 DIAGNOSTICS
-</span><span class="">  609: 
-</span><span class="">  610: All user-visible strings raised by this module come from C&lt;%MESSAGES&gt;; each
-</span><span class="">  611: key is formatted with C&lt;sprintf&gt;.
+<span class="">  592: 	my ($self) = @_;
+</span><span class="">  593: 	return scalar @{ $self-&gt;{_warnings} } &gt; 0;
+</span><span class="">  594: }
+</span><span class="">  595: 
+</span><span class="">  596: # ---------------------------------------------------------------------------
+</span><span class="">  597: # Private helpers
+</span><span class="">  598: # ---------------------------------------------------------------------------
+</span><span class="">  599: 
+</span><span class="">  600: sub _record_warning {
+</span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic."><span class="lcsaj-tip"><span class="lcsaj-dot">●</span><span class="lcsaj-tip-text">601 → 604 → 607</span></span>  601: 	my ($self, $msg) = @_;
+</span><p> <b> Mutants (Total: 2, Killed: 2, Survived: 0)</b><p><span class="">  602: 	push @{ $self-&gt;{_warnings} }, $msg;
+</span><span class="">  603: 	$self-&gt;{_counts}{warnings}++;
+</span><span class="">  604: 	if (defined $self-&gt;{_warnings_fh}) {
+</span><span class="">  605: 		print { $self-&gt;{_warnings_fh} } &#39;WARNING: &#39;, $msg, &quot;\n&quot;;
+</span><span class="">  606: 	}
+</span><span class=""><span class="lcsaj-tip"><span class="lcsaj-dot">●</span><span class="lcsaj-tip-text">607 → 607 → 610</span></span>  607: 	if ($self-&gt;{_level} &gt;= $LOG_NORMAL) {
+</span><span class="">  608: 		print STDERR &#39;WARNING: &#39;, $msg, &quot;\n&quot;;
+</span><span class="">  609: 	}
+</span><span class="">  610: 	return;
+</span><span class="">  611: }
 </span><span class="">  612: 
-</span><span class="">  613: | Code                   | Meaning                                    | Resolution                     |
-</span><span class="">  614: |------------------------|--------------------------------------------|--------------------------------|
-</span><span class="">  615: | error_internal         | Internal error (including an invalid log  | Report as a bug                |
-</span><span class="">  616: |                        | level passed to C&lt;new&gt;)                    |                                |
-</span><span class="">  617: | error_open_warn_file   | The warnings file could not be opened      | Check the path and permissions |
-</span><span class="">  618: | warn_unsupported_obj   | NWC object has no MusicXML mapping         | Recorded as a warning          |
-</span><span class="">  619: | warn_approx_feature    | NWC feature was approximated               | Recorded as a warning          |
-</span><span class="">  620: | warn_no_equivalent     | NWC feature has no MusicXML equivalent     | Preserved in diagnostics       |
-</span><span class="">  621: | info_file_start        | Conversion of a file has started           | Informational                  |
-</span><span class="">  622: | info_file_done         | Conversion of a file has finished          | Informational                  |
-</span><span class="">  623: | info_file_failed       | Conversion of a file has failed            | See the accompanying error     |
-</span><span class="">  624: | info_summary           | Batch summary (processed/successful/       | Informational                  |
-</span><span class="">  625: |                        | warnings/failed)                           |                                |
-</span><span class="">  626: 
-</span><span class="">  627: =head1 LIMITATIONS
+</span><span class="">  613: # Class-level helper; not a method so it can be called before construction.
+</span><span class="">  614: sub _fmt_msg {
+</span><span class="">  615: 	my ($key, @args) = @_;
+</span><span class="">  616: 	croak &quot;Unknown message key: $key&quot; unless exists $MESSAGES{$key};
+</span><span class="">  617: 	return sprintf $MESSAGES{$key}, @args;
+</span><span class="">  618: }
+</span><span class="">  619: 
+</span><span class="">  620: 1;
+</span><span class="">  621: 
+</span><span class="">  622: __END__
+</span><span class="">  623: 
+</span><span class="">  624: =head1 DIAGNOSTICS
+</span><span class="">  625: 
+</span><span class="">  626: All user-visible strings raised by this module come from C&lt;%MESSAGES&gt;; each
+</span><span class="">  627: key is formatted with C&lt;sprintf&gt;.
 </span><span class="">  628: 
-</span><span class="">  629: =over 4
-</span><span class="">  630: 
-</span><span class="">  631: =item * Warning file is opened externally; this module does not open files itself.
-</span><span class="">  632: 
-</span><span class="">  633: =item * Thread safety is not guaranteed.
-</span><span class="">  634: 
-</span><span class="">  635: =back
-</span><span class="">  636: 
-</span><span class="">  637: =head1 AUTHOR
-</span><span class="">  638: 
-</span><span class="">  639: Nigel Horne C&lt;&lt; &lt;nigel.horne@gmail.com&gt; &gt;&gt;
-</span><span class="">  640: 
-</span><span class="">  641: =head1 LICENSE
+</span><span class="">  629: | Code                   | Meaning                                    | Resolution                     |
+</span><span class="">  630: |------------------------|--------------------------------------------|--------------------------------|
+</span><span class="">  631: | error_internal         | Internal error (including an invalid log  | Report as a bug                |
+</span><span class="">  632: |                        | level passed to C&lt;new&gt;)                    |                                |
+</span><span class="">  633: | error_open_warn_file   | The warnings file could not be opened      | Check the path and permissions |
+</span><span class="">  634: | warn_unsupported_obj   | NWC object has no MusicXML mapping         | Recorded as a warning          |
+</span><span class="">  635: | warn_approx_feature    | NWC feature was approximated               | Recorded as a warning          |
+</span><span class="">  636: | warn_no_equivalent     | NWC feature has no MusicXML equivalent     | Preserved in diagnostics       |
+</span><span class="">  637: | info_file_start        | Conversion of a file has started           | Informational                  |
+</span><span class="">  638: | info_file_done         | Conversion of a file has finished          | Informational                  |
+</span><span class="">  639: | info_file_failed       | Conversion of a file has failed            | See the accompanying error     |
+</span><span class="">  640: | info_summary           | Batch summary (processed/successful/       | Informational                  |
+</span><span class="">  641: |                        | warnings/failed)                           |                                |
 </span><span class="">  642: 
-</span><span class="">  643: Copyright 2026 Nigel Horne.
+</span><span class="">  643: =head1 LIMITATIONS
 </span><span class="">  644: 
-</span><span class="">  645: Usage is subject to the GPL2 licence terms.
-</span><span class="">  646: If you use it,
-</span><span class="">  647: please let me know.
+</span><span class="">  645: =over 4
+</span><span class="">  646: 
+</span><span class="">  647: =item * Warning file is opened externally; this module does not open files itself.
 </span><span class="">  648: 
-</span><span class="">  649: =cut
+</span><span class="">  649: =item * Thread safety is not guaranteed.
+</span><span class="">  650: 
+</span><span class="">  651: =back
+</span><span class="">  652: 
+</span><span class="">  653: =head1 AUTHOR
+</span><span class="">  654: 
+</span><span class="">  655: Nigel Horne C&lt;&lt; &lt;nigel.horne@gmail.com&gt; &gt;&gt;
+</span><span class="">  656: 
+</span><span class="">  657: =head1 LICENSE
+</span><span class="">  658: 
+</span><span class="">  659: Copyright 2026 Nigel Horne.
+</span><span class="">  660: 
+</span><span class="">  661: Usage is subject to the GPL2 licence terms.
+</span><span class="">  662: If you use it,
+</span><span class="">  663: please let me know.
+</span><span class="">  664: 
+</span><span class="">  665: =cut
 </span></pre>
 
 <script>

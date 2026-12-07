@@ -4,402 +4,402 @@
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974170.24257,
+         "finish" : 1796652267.32973,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1795973906.27176,
-         "version" : "0.003.2"
+         "start" : 1796652002.37175,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973906.38388,
+         "finish" : 1796652002.48501,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1795973906.38377,
-         "version" : "0.003.2"
+         "start" : 1796652002.48487,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973906.69467,
+         "finish" : 1796652002.80524,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/00-load.t",
-         "start" : 1795973906.69377,
-         "version" : "0.003.2"
+         "start" : 1796652002.80429,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973907.30937,
+         "finish" : 1796652003.42881,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/10-nwc.t",
-         "start" : 1795973907.30666,
-         "version" : "0.003.2"
+         "start" : 1796652003.42596,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973907.56526,
+         "finish" : 1796652003.68729,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/20-parser.t",
-         "start" : 1795973907.55616,
-         "version" : "0.003.2"
+         "start" : 1796652003.67824,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973907.93668,
+         "finish" : 1796652004.05866,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/30-musicxml.t",
-         "start" : 1795973907.92265,
-         "version" : "0.003.2"
+         "start" : 1796652004.04138,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973910.96678,
+         "finish" : 1796652007.09238,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/40-input.t",
-         "start" : 1795973908.41747,
-         "version" : "0.003.2"
+         "start" : 1796652004.54402,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973911.59929,
+         "finish" : 1796652007.73185,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/50-events.t",
-         "start" : 1795973911.5121,
-         "version" : "0.003.2"
+         "start" : 1796652007.63955,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973914.89309,
+         "finish" : 1796652011.0587,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/cgi_security.t",
-         "start" : 1795973912.27574,
-         "version" : "0.003.2"
+         "start" : 1796652008.42046,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973931.8723,
+         "finish" : 1796652028.13735,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/cli.t",
-         "start" : 1795973915.66057,
-         "version" : "0.003.2"
+         "start" : 1796652011.88078,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973915.92894,
+         "finish" : 1796652012.15111,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973915.92828,
-         "version" : "0.003.2"
+         "start" : 1796652012.15038,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973916.63445,
+         "finish" : 1796652012.86331,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973916.62395,
-         "version" : "0.003.2"
+         "start" : 1796652012.85273,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973917.33679,
+         "finish" : 1796652013.57679,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973917.32772,
-         "version" : "0.003.2"
+         "start" : 1796652013.56757,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973918.03773,
+         "finish" : 1796652014.28894,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973918.02849,
-         "version" : "0.003.2"
+         "start" : 1796652014.27968,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973918.74877,
+         "finish" : 1796652015.01257,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973918.73083,
-         "version" : "0.003.2"
+         "start" : 1796652014.99454,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973919.46796,
+         "finish" : 1796652015.73793,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973919.44912,
-         "version" : "0.003.2"
+         "start" : 1796652015.71912,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973922.72755,
+         "finish" : 1796652019.00569,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973920.17031,
-         "version" : "0.003.2"
+         "start" : 1796652016.44876,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973925.98366,
+         "finish" : 1796652022.27765,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
-         "run" : "/tmp/oLNztHrjjS/cli_driver.pl",
-         "start" : 1795973923.41114,
-         "version" : "0.003.2"
+         "run" : "/tmp/GEDutCVAqS/cli_driver.pl",
+         "start" : 1796652019.70788,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973929.23171,
-         "name" : "Music-NWC2MusicXML",
-         "perl" : "5.40.5",
-         "run" : "bin/nwc2musicxml",
-         "start" : 1795973926.69379,
-         "version" : "0.003.2"
-      },
-      {
-         "OS" : "linux",
-         "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
-         "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973929.95731,
+         "finish" : 1796652025.52017,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973929.956,
-         "version" : "0.003.2"
+         "start" : 1796652022.99645,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973930.66792,
+         "finish" : 1796652026.24672,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "bin/nwc2musicxml",
-         "start" : 1795973930.64859,
-         "version" : "0.003.2"
+         "start" : 1796652026.24535,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973931.43511,
+         "finish" : 1796652026.97397,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
-         "run" : "/tmp/nNMEmH4xLK/cli_driver.pl",
-         "start" : 1795973931.39657,
-         "version" : "0.003.2"
+         "run" : "bin/nwc2musicxml",
+         "start" : 1796652026.95451,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973941.35242,
+         "finish" : 1796652027.70157,
+         "name" : "Music-NWC2MusicXML",
+         "perl" : "5.40.5",
+         "run" : "/tmp/shPef4AY0g/cli_driver.pl",
+         "start" : 1796652027.6634,
+         "version" : "0.003.3"
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
+         "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
+         "finish" : 1796652037.41293,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/data-flow.t",
-         "start" : 1795973932.61947,
-         "version" : "0.003.2"
+         "start" : 1796652028.89402,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795973942.76748,
+         "finish" : 1796652038.82854,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/domain.t",
-         "start" : 1795973942.15012,
-         "version" : "0.003.2"
+         "start" : 1796652038.21109,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974109.65422,
+         "finish" : 1796652206.67928,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/edge_cases.t",
-         "start" : 1795973943.52576,
-         "version" : "0.003.2"
+         "start" : 1796652039.6003,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974111.09779,
+         "finish" : 1796652208.13445,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/function.t",
-         "start" : 1795974110.90118,
-         "version" : "0.003.2"
+         "start" : 1796652207.93665,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974163.66222,
+         "finish" : 1796652260.7231,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/integration.t",
-         "start" : 1795974111.94085,
-         "version" : "0.003.2"
+         "start" : 1796652208.98783,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974112.07726,
+         "finish" : 1796652209.12518,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1795974112.05528,
-         "version" : "0.003.2"
+         "start" : 1796652209.10311,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974164.45855,
+         "finish" : 1796652261.51349,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/locales.t",
-         "start" : 1795974164.40281,
-         "version" : "0.003.2"
+         "start" : 1796652261.45957,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974164.90226,
+         "finish" : 1796652261.95584,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/mutant_killers.t",
-         "start" : 1795974164.88461,
-         "version" : "0.003.2"
+         "start" : 1796652261.93788,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974165.42979,
+         "finish" : 1796652262.48379,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/no404s.t",
-         "start" : 1795974165.42956,
-         "version" : "0.003.2"
+         "start" : 1796652262.48356,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974165.8172,
+         "finish" : 1796652262.87673,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/path.t",
-         "start" : 1795974165.70394,
-         "version" : "0.003.2"
+         "start" : 1796652262.75824,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974167.71344,
+         "finish" : 1796652264.78206,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/transaction.t",
-         "start" : 1795974166.59926,
-         "version" : "0.003.2"
+         "start" : 1796652263.66837,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974168.4004,
+         "finish" : 1796652265.48799,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/triplets.t",
-         "start" : 1795974168.38715,
-         "version" : "0.003.2"
+         "start" : 1796652265.47322,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974169.13044,
+         "finish" : 1796652266.21133,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/unit.t",
-         "start" : 1795974168.99902,
-         "version" : "0.003.2"
+         "start" : 1796652266.07609,
+         "version" : "0.003.3"
       },
       {
          "OS" : "linux",
          "abstract" : "Convert NoteWorthy Composer 2 C<.nwc> score files to MusicXML.",
          "dir" : "/home/runner/work/nwc2musicxml/nwc2musicxml",
-         "finish" : 1795974169.88582,
+         "finish" : 1796652266.97641,
          "name" : "Music-NWC2MusicXML",
          "perl" : "5.40.5",
          "run" : "t/voices.t",
-         "start" : 1795974169.84069,
-         "version" : "0.003.2"
+         "start" : 1796652266.9328,
+         "version" : "0.003.3"
       }
    ],
    "summary" : {
-      "/tmp/nNMEmH4xLK/cli_driver.pl" : {},
-      "/tmp/oLNztHrjjS/cli_driver.pl" : {},
+      "/tmp/GEDutCVAqS/cli_driver.pl" : {},
+      "/tmp/shPef4AY0g/cli_driver.pl" : {},
       "Total" : {
          "branch" : {
             "covered" : 604,
@@ -409,17 +409,17 @@
             "uncoverable" : 0
          },
          "condition" : {
-            "covered" : 462,
-            "error" : 241,
-            "percentage" : 65.7183499288763,
+            "covered" : 463,
+            "error" : 240,
+            "percentage" : 65.8605974395448,
             "total" : 703,
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 1804,
+            "covered" : 1806,
             "error" : 114,
-            "percentage" : 94.0563086548488,
-            "total" : 1918
+            "percentage" : 94.0625,
+            "total" : 1920
          },
          "subroutine" : {
             "covered" : 256,
@@ -428,10 +428,10 @@
             "total" : 267
          },
          "total" : {
-            "covered" : 3126,
-            "error" : 484,
-            "percentage" : 86.5927977839335,
-            "total" : 3610,
+            "covered" : 3129,
+            "error" : 483,
+            "percentage" : 86.6279069767442,
+            "total" : 3612,
             "uncoverable" : 0
          }
       },
@@ -580,9 +580,9 @@
             "uncoverable" : 0
          },
          "condition" : {
-            "covered" : 281,
-            "error" : 161,
-            "percentage" : 63.5746606334842,
+            "covered" : 282,
+            "error" : 160,
+            "percentage" : 63.8009049773756,
             "total" : 442,
             "uncoverable" : 0
          },
@@ -599,9 +599,9 @@
             "total" : 64
          },
          "total" : {
-            "covered" : 1548,
-            "error" : 278,
-            "percentage" : 84.7754654983571,
+            "covered" : 1549,
+            "error" : 277,
+            "percentage" : 84.8302300109529,
             "total" : 1826,
             "uncoverable" : 0
          }
@@ -655,10 +655,10 @@
             "uncoverable" : 0
          },
          "statement" : {
-            "covered" : 257,
+            "covered" : 259,
             "error" : 26,
-            "percentage" : 90.8127208480565,
-            "total" : 283
+            "percentage" : 90.8771929824561,
+            "total" : 285
          },
          "subroutine" : {
             "covered" : 44,
@@ -667,10 +667,10 @@
             "total" : 51
          },
          "total" : {
-            "covered" : 476,
+            "covered" : 478,
             "error" : 102,
-            "percentage" : 82.3529411764706,
-            "total" : 578,
+            "percentage" : 82.4137931034483,
+            "total" : 580,
             "uncoverable" : 0
          }
       },

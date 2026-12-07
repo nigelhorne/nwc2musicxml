@@ -345,7 +345,7 @@ Approximate LCSAJ segments: 33<br>
 </span><span class="">    4: use warnings;
 </span><span class="">    5: use autodie qw(open close);
 </span><span class="">    6: 
-</span><span class="">    7: our $VERSION = &#39;0.003.2&#39;;
+</span><span class="">    7: our $VERSION = &#39;0.003.3&#39;;
 </span><span class="">    8: 
 </span><span class="">    9: use Carp qw(croak carp);
 </span><span class="">   10: use Readonly;
@@ -397,7 +397,7 @@ Approximate LCSAJ segments: 33<br>
 </span><span class="">   56: 
 </span><span class="">   57: =head1 VERSION
 </span><span class="">   58: 
-</span><span class="">   59: 0.003.2
+</span><span class="">   59: 0.003.3
 </span><span class="">   60: 
 </span><span class="">   61: =head1 SYNOPSIS
 </span><span class="">   62: 
@@ -791,7 +791,7 @@ Approximate LCSAJ segments: 33<br>
 </span><span class="">  450:  [NWCDecoderInit]
 </span><span class="">  451:    diagnostics : Diagnostics
 </span><span class="">  452: 
-</span><span class="">  453:  (placeholder -- populate with Z calculus as implementation matures)
+</span><span class="">  453:  diagnostics&#39; = diagnostics?  (a default Diagnostics is created when none is given)
 </span><span class="">  454: 
 </span><span class="">  455: =head2 read
 </span><span class="">  456: 
@@ -800,31 +800,33 @@ Approximate LCSAJ segments: 33<br>
 </span><span class="">  459:    ----------
 </span><span class="">  460:    result! : NWCTXT
 </span><span class="">  461: 
-</span><span class="">  462:  (placeholder)
-</span><span class="">  463: 
-</span><span class="">  464: =head2 decode
-</span><span class="">  465: 
-</span><span class="">  466:  [Decode]
-</span><span class="">  467:    data?     : BinaryData
-</span><span class="">  468:    filename? : FileName
-</span><span class="">  469:    ----------
-</span><span class="">  470:    nwctxt!   : NWCTXT
-</span><span class="">  471: 
-</span><span class="">  472:  (placeholder)
-</span><span class="">  473: 
-</span><span class="">  474: =head1 AUTHOR
+</span><span class="">  462:  Pre : filename? names a readable file
+</span><span class="">  463:  Post: result! = decode(contents(filename?))
+</span><span class="">  464: 
+</span><span class="">  465: =head2 decode
+</span><span class="">  466: 
+</span><span class="">  467:  [Decode]
+</span><span class="">  468:    data?     : BinaryData
+</span><span class="">  469:    filename? : FileName
+</span><span class="">  470:    ----------
+</span><span class="">  471:    nwctxt!   : NWCTXT
+</span><span class="">  472: 
+</span><span class="">  473:  Pre : data? begins with the NWC 2.x magic and a zlib stream
+</span><span class="">  474:  Post: nwctxt! = inflate(data?), valid UTF-8 (Latin-1 fallback)
 </span><span class="">  475: 
-</span><span class="">  476: Nigel Horne C&lt;&lt; &lt;njh@nigelhorne.com&gt; &gt;&gt;
+</span><span class="">  476: =head1 AUTHOR
 </span><span class="">  477: 
-</span><span class="">  478: =head1 LICENSE
+</span><span class="">  478: Nigel Horne C&lt;&lt; &lt;njh@nigelhorne.com&gt; &gt;&gt;
 </span><span class="">  479: 
-</span><span class="">  480: Copyright 2026 Nigel Horne.
+</span><span class="">  480: =head1 LICENSE
 </span><span class="">  481: 
-</span><span class="">  482: Usage is subject to the GPL2 licence terms.
-</span><span class="">  483: If you use it,
-</span><span class="">  484: please let me know.
-</span><span class="">  485: 
-</span><span class="">  486: =cut
+</span><span class="">  482: Copyright 2026 Nigel Horne.
+</span><span class="">  483: 
+</span><span class="">  484: Usage is subject to the GPL2 licence terms.
+</span><span class="">  485: If you use it,
+</span><span class="">  486: please let me know.
+</span><span class="">  487: 
+</span><span class="">  488: =cut
 </span></pre>
 
 <script>
