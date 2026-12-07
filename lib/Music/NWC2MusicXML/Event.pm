@@ -3,7 +3,7 @@ package Music::NWC2MusicXML::Event;
 use strict;
 use warnings;
 
-our $VERSION = '0.003.2';
+our $VERSION = '0.003.3';
 
 use Carp qw(croak carp);
 use Readonly;
@@ -76,7 +76,7 @@ or score metadata record.
 
 =head1 VERSION
 
-0.003.2
+0.003.3
 
 =head1 SYNOPSIS
 

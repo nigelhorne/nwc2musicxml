@@ -4,7 +4,7 @@ use strict;
 use warnings;
 use autodie qw(:all);
 
-our $VERSION = '0.003.2';
+our $VERSION = '0.003.3';
 
 use Carp qw(croak carp);
 use Readonly;
@@ -63,7 +63,7 @@ representation.
 
 =head1 VERSION
 
-0.003.2
+0.003.3
 
 =head1 SYNOPSIS
 
@@ -597,11 +597,13 @@ sub _handle_time_sig {
 sub _handle_tempo {
 	my ($self, $fields) = @_;
 	my $h = $self->_fields_to_hash($fields);
+	my $tempo_base = $h->{Base} // 'Quarter';
+	$tempo_base =~ s/^(\w+)\s+Dotted$/Dotted $1/i;
 	$self->_append_event(Music::NWC2MusicXML::Event->new(
 		type => 'Tempo',
 		data => {
 			bpm  => $h->{Tempo} // 120,
-			base => $h->{Base}  // 'Quarter',
+			base => $tempo_base,
 			text => $h->{Text}  // '',
 		},
 	));

@@ -3,7 +3,7 @@ package Music::NWC2MusicXML::Score;
 use strict;
 use warnings;
 
-our $VERSION = '0.003.2';
+our $VERSION = '0.003.3';
 
 use Carp qw(croak carp);
 use List::Util qw(any);
@@ -40,7 +40,7 @@ Music::NWC2MusicXML::Score - Internal representation of a complete NWC score.
 
 =head1 VERSION
 
-0.003.2
+0.003.3
 
 =head1 SYNOPSIS
 
